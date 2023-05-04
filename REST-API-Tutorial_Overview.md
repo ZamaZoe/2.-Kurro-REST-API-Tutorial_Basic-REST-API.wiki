@@ -1,136 +1,99 @@
-Before we dive into this tutorial, let us get an understanding of what is a REST, Flask, Flask-Smorest API
+# Introduction
+Before venturing into this tutorial, let us expand on understanding an API, REST, REST API, and REST API with Flask.
 
-What is REST API
-A REST (Representational State Transfer) API (Application Programming Interface) is a type of web API that uses HTTP requests to perform data operations and exchange data between client and server. It is a set of rules and principles for building web services that allow communication between different systems over the internet. REST APIs are designed to be simple and efficient, making use of HTTP methods like GET, POST, PUT, and DELETE to interact with resources (data entities) represented by URIs (Uniform Resource Identifiers).
-
-REST APIs are stateless, meaning that the server does not store any session information about the client. Instead, each request sent by the client contains all the necessary information to complete the request. This makes REST APIs highly scalable and easy to cache, as they can be processed quickly and efficiently by web servers and other infrastructure components.
-
-What is a Flask Stores REST API
-is a web application programming interface (API) built using Flask, a popular Python web framework, which allows users to interact with a database of stores using RESTful principles.
-
-REST (Representational State Transfer) is a style of web architecture that utilizes HTTP requests to access and manipulate resources, such as data stored in a database. In the case of a Flask Stores REST API, the data store might be a database, file system, or any other type of persistent data storage. The API provides a set of endpoints (URLs) that map to specific resources in the data store, and clients can use HTTP methods such as GET, POST, PUT, and DELETE to interact with these endpoints and perform various CRUD (create, read, update, delete) operations.
-
-To interact with the Flask Stores REST API, users can send HTTP requests to specific endpoints defined in the API, such as /stores to retrieve a list of all stores, or /stores/string:name/items to retrieve a list of items associated with a specific store. The API then responds with data formatted in a specified way, such as JSON.
-
-For example, Kurro Flask Stores REST API is a store-related website that allow customers to add stores and items. The API provides endpoints for retrieving stores and items information, adding items to a shopping cart, and checking out, among other operations. Other applications could also use the API to perform tasks such as inventory management or order tracking.
+# What is an API?
+**API** is an acronym for "**Application Programming Interface**." It is a set of protocols, tools, and standards for building software applications. APIs allow different software applications to communicate with each other and exchange data, as shown in the following infographic. 
 
 
-***
-What is a REST API?
-What is an API?
-API stands for "Application Programming Interface", but that's not an overly helpful name!
+</p align="center"> 
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.2.png" width="950" height="325">
+</p>
 
-The most important part of the term is "Interface". Just as the interface to a car is the parts we humans interact with (steering wheel, pedals, gear stick), the interface to an application is the code that another application can interact with.
+Looking at the diagram above, let's say you have a mobile app that needs to access data from a server. The API acts as a middleman between the app and the server, allowing them to exchange data and information.
 
-This way, any part of an application that can be "called" or "executed" from another application, is part of that application's API.
+# How does an API work?
+An API allows one application to request information or functionality from another application in a standardized way without understanding the underlying technical details of how the other application works.
 
-For example, let's say you make a simple Python library to save data to a database. This is what the library looks like:
+## Here's how it works in more detail: 
+1. The source API publishes the API, which defines the rules and specifications for accessing the data or functionality it provides.
+2. The API consumer (such as a mobile app) sends a call (a request) to the API, asking for a specific data set or functionality.
+3. The API processes the request and retrieves the requested data or performs the requested action.
+4. The API returns a response to the API consumer containing the requested data or confirmation of the task's success status.
+5. The API consumer can then use the data or functionality the API provides in its application.
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Application%20A%20Functionality%20-%20How%20does%20an%20API%20work%20-2.1.png" width="950" height="325">
+</p>
+
+## Example: 
+This example shows an implemented simple Python library that can save data to a database. The "library" has an API: the **`save_to_db`** and **`get_from_db`** functions, which it makes available to other software programs (or parts of programs); those programs should use these functions to store and retrieve data from a database.
+
+
+```python
 def save_to_db(what_to_save):
     pass
 
 
 def get_from_db(query):
     pass
+````
 
-Assume that the functions are implemented and they do something!
+By exposing these functions through its API, the library makes it easy for other programs to use its functionality without writing their database access code. That helps to reduce code duplication and makes it easier to build more complex applications by leveraging the functionality provided by the library, as highlighted in the following infographic. 
 
-This "library" has an API: the save_to_db and get_from_db functions. These are the functions that the library makes available to other programs (or parts of programs), which those other programs should use to save and get data from a database.
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.1.png" width="950" height="325">
+</p>
 
-If you look at it this way, almost everything in programming has at least an "interface".
+# What is REST?
+**REST** is an acronym for **Representational State Transfer**, a software architectural style for building web applications. It is a set of constraints that define how web services should communicate, built around the concept of **resources** and identified by URIs (**Uniform Resource Identifiers**). Therefore, REST applies when making web APIs, allowing different software systems to communicate over the internet.
 
-As another example, when you code a class, it has an interface: the public attributes and methods.
+The main idea behind REST is to use [HTTP](https://en.wikipedia.org/wiki/HTTP) as a communication protocol between the client and the server. RESTful services allow access and manipulation of a set of resources with a uniform interface, which comprises the following basic operations (HTTP methods):
 
-So the key to an API is that it has to be publicly callable, and it allows the client (whoever calls it) to interact with the program that offers the API.
+**GET:** retrieves a resource from the server.
 
-An API with Flask
-When we make Flask apps, we also have some public functions that can be called. Our public functions are each associated to an endpoint, such as /store.
+**POST:** sends data to the server for processing; used for creating new resources or submitting data to a server for processing.
 
-That way a client (such as another Python program, or even a web browser) can access the /store endpoint of our application, and we can run some code and return a value.
+**PUT:** updates a resource on the server, applicable when modifying an existing resource, and creates a new one if it does not exist.
 
-If our Flask app is hosted at http://my-flask-app.com, then accessing http://my-flask-app.com/store would execute the function associated with the /store endpoint in our app, and the client would receive the data returned by the associated function.
+**DELETE:** deletes a resource on the server.
 
-That data might look like this:
+**PATCH:** partially updates a resource on the server, applicable when you want to modify only part of a resource without affecting the rest.
 
-{
-    "stores": [
-        {
-            "name": "My Store",
-            "items": [
-                {
-                    "name": "my item",
-                    "price": 15.99
-                }
-            ]
-        }
-    ]
-}
+**OPTIONS:** retrieves the HTTP methods supported by a resource. That is useful for knowing the operations performed on a resource.
 
-The purpose of APIs
-We've learned that we can make a Flask app and expose certain functions to the public by using endpoints. Clients can then make requests (we'll learn how later), and get data.
 
-Clients can also send data, which the Flask functions can use.
+# What is a REST API?
+A **REST API** is a web API that follows the principles of the REST architecture (**built around the concept of resources**), uses HTTP (**Hypertext Transfer Protocol**) as its communication protocol, and relies on a **client-server architecture**. 
 
-But why? If you want to use certain functions, why not just code them in your application?
+## What is a Resource?
 
-There's one main reason: so two or more clients can use the API without having to duplicate the logic that the API offers inside their own code.
+In a REST API, a resource is an object or representation of data that clients can access and manipulate using HTTP methods (GET, POST, PUT, DELETE, etc.) through a unique URI (Uniform Resource Identifier). A resource can have a unique identifier, such as a user, a product, a blog post, or a photo.
 
-Let's say you want to build a weather app.
+For example, an e-commerce website might have a "**products**" resource that allow clients to retrieve, create, update, or delete products. Each product would have a unique URI, such as **`/products/123`**, where 123 is the product ID.
 
-You could try to install sensors at the top of your house, connect them directly to the computer running your code, and then offer weather info based on what the sensors say...
+A client can interact with a RESTful API by forwarding a request to a specific URL, along with any required parameters and authentication credentials. The server will respond with a representation of the requested resource in a particular format, such as JSON, XML, or HTML.
 
-Or you could request weather data from the OpenWeatherMap API, just as tens of thousands of other devices do.
+## What is a Client?
 
-Much easier, and all you have to do is make a request to the API!
+# The main characteristics (or constraints) of a REST API are:
 
-What is a client?
-An API client can be any device, such as a web app or a mobile app.
+**Client-Server:** The client and server should be separate and interact through a standardized interface.
 
-Making an API for your own consumption
-Many software companies make APIs that only they use (so they aren't fully public).
+**Stateless:** Each request from the client to the server should contain all the necessary information to complete the request, and the server should not store any client context between requests.
 
-Here's an example. You're making a multiplayer mobile game, and you need to store information about the moves that your character is making.
+**Cacheable:** Responses from the server should be explicitly marked as cacheable or non-cacheable, which allows for the efficient use of caching mechanisms.
 
-In your mobile app code, you could connect to a central database and store the moves there. Apps in other mobile devices would also connect to the central database and store (and read) the moves from there.
+**Uniform Interface:** The interface between the client and server should be consistent, with resources identified by URIs and represented in a standardized format, such as JSON or XML.
 
-But what happens when you want to expand your app to other devices? Let's say, iOS and Android?
+**Layered System:** The system's design should have multiple layers, each responsible for a specific function. That allows for the separation of concerns and increased flexibility.
 
-Then you've got to duplicate your database logic in two places: the two app codebases. The problem is compounded if you want to expand to computers, consoles, etc.
+# What is a Flask REST API?
 
-It's easier to have an API which exposes certain functions that let your app save and retrieve data from a database, and have all your devices use that same API.
+# What is a Flask Stores REST API?
+It is a web application programming interface (API) built using Flask, a popular Python web framework, which allows users to interact with a database of stores using RESTful principles.
 
-It will be much simpler, and when you want to make database changes you most likely won't have to change the code of each mobile app.
+In the case of a Flask Stores REST API, the data store might be a database, file system, or any other type of persistent data storage. The API provides a set of endpoints (URLs) that map to specific resources in the data store, and clients can use HTTP methods such as GET, POST, PUT, and DELETE to interact with these endpoints and perform various CRUD (create, read, update, delete) operations.
 
-What is REST?
-Now that you know what an API is, a slightly more difficult question to answer is "What is a REST API?".
+For example, Kurro Flask Stores REST API is a store-related website that allows customers to add stores and items. The API provides endpoints for retrieving store and item information, adding items to a shopping cart, and checking out, among other operations. Other applications could also use the API to perform inventory management or order-tracking tasks.
 
-A REST API is just an API that follows specific conventions and has specific characteristics.
-
-REST APIs deal in resources, so every individual "thing" that can be named is a resource. For example, stores, items, tags, users, or less concrete things like temporal services or collections of other resources.
-
-The main characteristics (or constraints) of a REST API are:
-
-Uniform interface. Whichever way clients should access a certain resource should also be the way the access other resources. Clients should have a single way to retrieve resources.
-Client-server. Clients should know the endpoints of the API, but they should not be coupled to the development of the API. A client or a server may be swapped out for a different implementation without the other noticing.
-Stateless. The server (API) doesn't store anything about previous client requests. Each client request is treated as a brand new client. If the client needs the server to personalize the response, then the client must send the server whatever information the server needs in order to do so.
-Cacheable. The client or server must be able to cache the resources returned by the API. This is a very general constraint, but it's an important one.
-Layered system. REST APIs may be developed as multiple layers, where each layer interacts [only with the layer above and below it](https://excalidraw.com/#json=or3Umoigss4yIeuKg3cO8,qH6uDDCXc7DSjweqNvlmzw).
-If you'd like to read a very complete and exhaustive guide about everything that a REST API is, check out [this guide](https://restfulapi.net/).
-
-The API we'll build in this course
-In this course we'll build a REST API to expose interactions with stores, items, tags, and users. The API will allow clients to:
-
-Create and retrieve information about stores.
-Create, retrieve, search for, update, and delete items in those stores.
-Create tags and link them to items; and search for items with specific tags.
-Add user authentication to the client apps using the API.
-The API will have the endpoints shown below.
-
-WHAT DO THE LOCKS MEAN?
-It's usually important in APIs that only certain people have access to certain endpoints. For example, paying customers may have access to certain endpoints while free users may not.
-
-We'll deal with user authentication in a later section, but that's what the locks (🔒) mean below.
-
-One 🔒 means the user will need to have authenticated within the last few days to make a request.
-Two 🔒🔒 means the user will need to have authenticated within the last few minutes to make a request.
-No locks means anybody can make a request.
+To interact with the Kurro Flask Stores REST API, users can send HTTP requests to specific endpoints defined in the API, such as **`/stores`** to retrieve a list of all stores or **`/stores/string: name/items`** to retrieve a list of items associated with a specific store. The API then responds with data formatted in a specified way, such as JSON.
