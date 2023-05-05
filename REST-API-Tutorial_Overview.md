@@ -12,10 +12,10 @@ Before venturing into this tutorial, let us expand on understanding an API, REST
 Looking at the diagram above, let's say you have a mobile app that needs to access data from a server. The API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
 
 
-# How does an API work?
+# What is the Purpose of using an API?
 An API allows one application to request information or functionality from another application in a standardized way without understanding the underlying technical details of how the other application works.
 
-## Here's how it works in more detail: 
+## How does an API work? 
 1. The source API publishes the API, which defines the rules and specifications for accessing the data or functionality it provides.
 2. The API consumer/client (such as a mobile app) sends a call (a request) to the API, asking for a specific data set or functionality.
 3. The API processes the request and retrieves the requested data or performs the requested action.
@@ -26,8 +26,8 @@ An API allows one application to request information or functionality from anoth
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Application%20A%20Functionality%20-%20How%20does%20an%20API%20work%20-2.1.png" width="950" height="325">
 </p>
 
-## Example: 
-This example shows an implemented simple Python library that can save data to a database. The "library" has an API: the **`save_to_db`** and **`get_from_db`** functions, which it makes available to other software programs (or parts of programs); those programs should use these functions to store and retrieve data from a database.
+## The Benefits of using an API 
+This example shows the benefits of using an API through an implemented simple Python library that can save data to a database. The "library" has an API: the **`save_to_db`** and **`get_from_db`** functions, which it makes available to other software programs (or parts of programs); those programs should use these functions to store and retrieve data from a database.
 
 
 ```python
