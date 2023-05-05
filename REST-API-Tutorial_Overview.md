@@ -9,17 +9,18 @@ Before venturing into this tutorial, let us expand on understanding an API, REST
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.2.png" width="950" height="325">
 </p>
 
-Looking at the diagram above, let's say you have a mobile app that needs to access data from a server. The API acts as a middleman between the app and the server, allowing them to exchange data and information.
+Looking at the diagram above, let's say you have a mobile app that needs to access data from a server. The API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
+
 
 # How does an API work?
 An API allows one application to request information or functionality from another application in a standardized way without understanding the underlying technical details of how the other application works.
 
 ## Here's how it works in more detail: 
 1. The source API publishes the API, which defines the rules and specifications for accessing the data or functionality it provides.
-2. The API consumer (such as a mobile app) sends a call (a request) to the API, asking for a specific data set or functionality.
+2. The API consumer/client (such as a mobile app) sends a call (a request) to the API, asking for a specific data set or functionality.
 3. The API processes the request and retrieves the requested data or performs the requested action.
 4. The API returns a response to the API consumer containing the requested data or confirmation of the task's success status.
-5. The API consumer can then use the data or functionality the API provides in its application.
+5. The API consumer/client can then use the data or functionality the API provides in its application.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Application%20A%20Functionality%20-%20How%20does%20an%20API%20work%20-2.1.png" width="950" height="325">
@@ -69,11 +70,13 @@ A **REST API** is a web API that follows the principles of the REST architecture
 
 In a REST API, a resource is an object or representation of data that clients can access and manipulate using HTTP methods (GET, POST, PUT, DELETE, etc.) through a unique URI (Uniform Resource Identifier). A resource can have a unique identifier, such as a user, a product, a blog post, or a photo.
 
-For example, an e-commerce website might have a "**products**" resource that allow clients to retrieve, create, update, or delete products. Each product would have a unique URI, such as **`/products/123`**, where 123 is the product ID.
+For example, an e-commerce website might have a "**products**" resource that allows clients to retrieve, create, update, or delete products. Each product would have a unique URI, such as **`/products/123`**, where 123 is the product ID.
 
 A client can interact with a RESTful API by forwarding a request to a specific URL, along with any required parameters and authentication credentials. The server will respond with a representation of the requested resource in a particular format, such as JSON, XML, or HTML.
 
 ## What is a Client?
+
+In a REST API, a client is a software application that makes requests to a server for resources or services over the HTTP (Hypertext Transfer Protocol) protocol. The client can be a web browser, a mobile application, a desktop application, or any other software that can send and receive HTTP requests.
 
 # The main characteristics (or constraints) of a REST API are:
 
@@ -88,11 +91,16 @@ A client can interact with a RESTful API by forwarding a request to a specific U
 **Layered System:** The system's design should have multiple layers, each responsible for a specific function. That allows for the separation of concerns and increased flexibility.
 
 # What is a Flask REST API?
+Flask is a popular web framework for Python that allows you to create web applications and APIs. A Flask REST API is a web API built using the Flask framework that adheres to REST principles (Representational State Transfer), an architectural style for building distributed systems.
+
+Flask provides several extensions that make it easy to build a REST API, such as Flask-RESTful and Flask-RESTPlus. These extensions offer features such as request parsing, input validation, and documentation generation that simplify building a REST API.
+
+Overall, a Flask REST API allows you to expose your application's functionality to other applications or services in a standardized and easily accessible way.
 
 # What is a Flask Stores REST API?
 It is a web application programming interface (API) built using Flask, a popular Python web framework, which allows users to interact with a database of stores using RESTful principles.
 
-In the case of a Flask Stores REST API, the data store might be a database, file system, or any other type of persistent data storage. The API provides a set of endpoints (URLs) that map to specific resources in the data store, and clients can use HTTP methods such as GET, POST, PUT, and DELETE to interact with these endpoints and perform various CRUD (create, read, update, delete) operations.
+With a Flask Stores REST API, the data store might be a database, file system, or any other type of persistent data storage. The API provides a set of endpoints (URLs) that map to specific resources in the data store, and clients can use HTTP methods such as GET, POST, PUT, and DELETE to interact with these endpoints and perform various CRUD (create, read, update, delete) operations.
 
 For example, Kurro Flask Stores REST API is a store-related website that allows customers to add stores and items. The API provides endpoints for retrieving store and item information, adding items to a shopping cart, and checking out, among other operations. Other applications could also use the API to perform inventory management or order-tracking tasks.
 
