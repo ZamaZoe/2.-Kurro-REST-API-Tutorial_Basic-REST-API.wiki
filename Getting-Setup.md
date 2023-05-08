@@ -58,11 +58,8 @@ app = Flask(__name__)
 
 
 
-<div align="left">
-            <a href="https://www.youtube.com/watch?v=Px8OhWlSIsk">
-                          <img src="https://img.youtube.com/vi/Px8OhWlSIsk/o.jpg"style="width:150%;">
-            </a>
-</div>
+[![Alt text](https://img.youtube.com/vi/Px8OhWlSIsk/0.jpg)](https://www.youtube.com/watch?v=Px8OhWlSIsk)
+
 
 
 
