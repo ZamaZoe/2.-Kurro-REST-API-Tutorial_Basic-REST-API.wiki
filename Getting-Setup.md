@@ -14,22 +14,15 @@ Here are the steps to create a virtual environment:
   
 1. Create a project folder.
 2. Open the Visual Studio Code; open your project folder.
-
-* Activate the **`.vscode`** Folder inside the project folder. 
+ 
 3. To activate the virtual environment, open the IDE terminal and run the following command:
 
+https://user-images.githubusercontent.com/105212105/236959327-5a55b2e0-2793-4a21-8098-217d405b49a4.mp4
 
-```python
-python3.10 -m venv .venv source .venv/bin/activate
-```
+https://user-images.githubusercontent.com/105212105/236961307-2cee5222-95ba-4c95-816e-8f4d84baf870.mp4
 
-</p align="center">
-</video src="https://www.youtube.com/watch?v=Px8OhWlSIsk">
-</p>
 
-4. This will create a virtual environment folder inside the project folder.
-5. Delete the current IDE and select a new Python interpreter (with **`venv`**). 
-6. Select a new terminal; this will return the virtual environment terminal. 
+
 
 ## Step 2: Install Flask
 * To install the required packages for building a REST API, run the following command:
