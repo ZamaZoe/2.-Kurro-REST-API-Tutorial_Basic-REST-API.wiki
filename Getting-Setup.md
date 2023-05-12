@@ -19,14 +19,14 @@ This tutorial uses Visual Studio Code IDE, but feel free to use an IDE of your p
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/open%20folder.png"  height="425">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/open%20folder.png"  width="1050" height="425">
 </p>
 
 
 3. Navigate to the menu bar, select the "**Terminal**" option, and select "**New Terminal**." 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Open%20The%20new%20Terminal-1.png"  height="325">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Open%20The%20new%20Terminal-1.png">
 </p>
 
 4. From the command terminal, run this code: **`python -m venv .api_env`** 
@@ -40,11 +40,11 @@ This tutorial uses Visual Studio Code IDE, but feel free to use an IDE of your p
 
 5. You should see a virtual environment folder inside your project folder.
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Virtual%20Enviroment%20Folder-1.png" >
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Virtual%20Enviroment%20Folder-1.png">
 </p>
 
 
-
+ 
 ### 1.2 Here are the steps to activate a virtual environment.
 1. To activate a virtual environment, run this command: **`python3.10 -m venv .api_env source. venv/bin/activate.`**
 1. Delete the current command terminal; navigate to the menu bar and select the view option.
