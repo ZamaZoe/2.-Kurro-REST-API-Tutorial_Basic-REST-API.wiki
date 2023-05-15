@@ -9,19 +9,16 @@ Before we can begin the setup for building our REST API project in an IDE, we mu
 4. **Testing:** Creating a virtual environment for your REST API project makes setting up and running automated tests in a controlled environment easy. This can help ensure that your code works as expected and that any changes or updates you make do not introduce unexpected bugs or errors.
 
 # Getting Setup
-This tutorial uses Visual Studio Code IDE, but feel free to use an IDE of your preference.
+To complete the setup, please follow the steps outlined below; this tutorial uses Visual Studio Code IDE, but you may use an IDE of your preference.
 
 ## Step 1: Create a virtual environment and activate it
 ### 1.1 Here are the steps to create a virtual environment.  
-1. Create a project folder; you may name this "Stores_REST_API."
-2. Open the Visual Studio Code; open your project folder.
-
-
+1. Create a project folder; you may name this folder "**Stores_REST_API**."
+2. Open the Visual Studio Code, and open your project folder.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/open%20folder.png"  width="1050" height="425">
 </p>
-
 
 3. Navigate to the menu bar, select the "**Terminal**" option, and select "**New Terminal**." 
 
@@ -36,21 +33,60 @@ This tutorial uses Visual Studio Code IDE, but feel free to use an IDE of your p
 </p>
 
 
-**Note:** **`.api_env`** is the name of the environment folder; you may change this name to any name you like. 
+**Note:** **`.api_env`** is the name of the environment folder; you may change this name to any name you prefer. 
 
 5. You should see a virtual environment folder inside your project folder.
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Virtual%20Enviroment%20Folder-1.png">
 </p>
 
-
  
 ### 1.2 Here are the steps to activate a virtual environment.
 1. To activate a virtual environment, run this command: **`python3.10 -m venv .api_env source. venv/bin/activate.`**
-1. Delete the current command terminal; navigate to the menu bar and select the view option.
-1. From the view option, select Python interpreter; select the Python interpreter with the path to our virtual environment. 
-1. Navigate to the menu bar, select the terminal option, and select "new terminal."
-1. The terminal will display and show the activated virtual environment; you may proceed and install the requirements to build the REST API. 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Activatinng%20the%20virtual%20enviroment%20-%201.png" width="1050" height="425">
+</p>
+
+2. Delete the current command terminal; navigate to the menu bar and select the "**View**" option.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Delete%20the%20current%20command%20terminal%20-1.png" width="1050"height="425">
+</p>
+
+3. From the "**view**" option, select the "**Command Palette**" option; select the "**Python Interpreter**" option. 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20command%20Palette%20-1.png" width="1050" height="425">
+</p>
+
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Select%20Python%20Interpeter-1.png" width="1050" height="425">
+</p>
+
+4. From the "**Python Interpreter**" option, select an interpreter with a path to the virtual environment.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Select%20Python%20Interpeter-%20path%20with%20virtual%20enviroment-1.png">
+</p>
+
+5. Navigate to the menu bar, select the "**Terminal**" option, and select "**New Terminal**."
+
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Open%20The%20new%20Terminal-1.png">
+</p>
+
+
+6. The terminal will display and show the activated virtual environment; you may proceed and install the requirements to build the REST API. 
+
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Created%20Virtual%20Enviroment%20Command%20Terminal-1.png">
+</p>
+
 
 ### 1.3 Here are the steps to activate a virtual environment on Windows OS.
 1. Change the current directory to a virtual environment folder by running this command: **``cd .api_env``**
