@@ -46,6 +46,8 @@ To complete the setup, please follow here the outlined steps; this tutorial uses
 **Note:** 
 * The '**`venv`**' in Python is a built-in module that allows you to create and manage virtual environments. 
 * **`.api_venv`** is the name of the environment folder; you may change this name to any name you prefer.
+* Files that start with a dot (.) prefix in Unix-like operating systems (such as Linux and macOS) are typically hidden files. However, a dot prefix on this file name indicates that users should not directly access or modify the file in their regular file interactions; the dot prefix itself does not automatically hide the file.
+
 
  
 ### 1.2 Here are the steps to activate a virtual environment.
@@ -90,13 +92,13 @@ source venv/bin/activate.zsh
 
 * The activate script initializes the virtual environment and modifies your shell's environment variables to use the Python interpreter and libraries within the virtual environment.
 
-4. Delete the current command terminal. 
+4. To use a newly created virtual environment PowerShell, please delete the current command terminal.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Delete%20the%20current%20command%20terminal-2.1.png">
 </p>
 
-5.  Navigate to the menu bar and select the '**View**' option, and then select the '**Command Palette**' option, followed by the '**Python: Select Interpreter**' option.
+5.  Navigate to the menu bar, select the '**View**' option, then select the '**Command Palette**' option, followed by the '**Python: Select Interpreter**' option. Alternatively, press '**CTRL+SHIFT+P**.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20command%20Palette%20-2.1.png">
@@ -136,10 +138,10 @@ https://user-images.githubusercontent.com/105212105/236959327-5a55b2e0-2793-4a21
 ***
 
 ## **Step 2:** Install Flask
-* To install the required packages for building a REST API, run the following command:
+1. To install the required packages for building a REST API, run the following command:
 
 ````python
-pip install Flask
+pip install flask
 ````
 
 </p align="center">
@@ -147,7 +149,7 @@ pip install Flask
 </p>
  
 
-* The installation process will take a few seconds to finish, and when completed, you should have Flask installed inside the virtual environment. And you should be able to see inside lib various packages such as Flask and Jinja2, et cetera.
+2. The installation process will take a few seconds to finish, and when completed, you should have Flask installed inside the virtual environment. And you should be able to see inside lib various packages such as Flask and Jinja2, et cetera.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/step2-%20pip%20install%20flask-%20Python%20packages-1.png">
@@ -159,13 +161,13 @@ pip install Flask
 
 ## **Step 3:** Create a file for the Flask app (you can name it app.py); create the Flask app.
 ### Here are the steps to create a file for the Flask app: 
-* To create a file for the Flask app, click on the project folder, select the '**New File**' option, and name the file '**`app.py`**.'
+1. To create a file for the Flask app, click on the project folder, select the '**New File**' option, and name the file '**`app.py`**.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Step3-%20Create%20a%20new%20file.1-1.png">
 </p>
 
-* To create the Flask app, write the following code into the IDE and save.
+2. To create the Flask app, we will write a standard boilerplate:
 
 ```python
 from flask import Flask
@@ -175,20 +177,27 @@ app = Flask(__name__)
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Step3-%20Create%20a%20new%20file.1-write%20the%20code-1.png">
 </p>
-
+3. '**` app`**' is a Flask with**` __name__ `** as the argument; this code snippet creates a Flask app with the provided name, which we will use to build the rest of the REST API project.
 
 ***
 
-
 ## **Step 4:** Use the Flask Command-Line Interface (CLI) to start the app and launch it
+To start and launch your Flask app, follow these steps:
 
-* To run the app, run the following command: '**`flask run`**.'
+1. Ensure that the terminal has the virtual environment activated and that you are in the folder that contains '**`app.py`**.'
+
+2. To run the app, run the following command: '**`flask run`** in the terminal.'
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/step4%20-%20flask%20run-%20404%20not%20found-1.png">
 </p>
 
-* When you launch the app, you won't notice any output yet; since this is part of the initial setup.
-* We have finished our setup, so it's time to build our first API endpoint in the section ahead. 
+3. This command creates a Flask app and starts it. Initially, you won't see any output.
+4. The app will run at `127.0.0.1:5000`, which is the address where you can make requests.
+5. since you have not defined endpoints or functionality, any request made to the app's address will return a 404 not found error.
+6. To stop the app, use the keyboard shortcut `**Ctrl+C**.`
+
+Now you're ready to define endpoints and add functionality to your Flask app in the section ahead. 
 
 
 ### Here is the short video showing the setup for our REST API project.
