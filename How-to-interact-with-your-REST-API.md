@@ -4,10 +4,28 @@ Welcome back!
 
 We created our first REST API endpoint in the previous section, but before we let clients interact with the API, we must test the API to ensure that it functions as expected. This section will teach you how to test your REST API by sending HTTP requests and getting responses.
 
-</p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Our%20First%20Endpoint-1.png" width="1080"height="425">
-</p>
+```python
+from flask import Flask
 
+app = Flask(__name__)
+
+stores = [
+    {
+        "name": "Kurro Stores",
+        "items": [
+            {
+                "name": "iMac",
+                "price": 37.99
+                }
+            ]
+        }
+    ]
+
+# Our first endpoint
+@app.get("/store")   # http://127.0.0.1:5000/store
+def get_stores():
+    return {"stores": stores}
+```
 
 ### There are two fundamental ways to test the API:  
 
@@ -50,6 +68,14 @@ To test our REST API using Insomnia, we must first install it on our machine. Yo
 ## Step 3: Create your first request, `GET/store`.
 
 We will begin by making a **`GET`** request to the API to align with our first defined endpoint to retrieve the stores.
+
+```python
+
+# Our first endpoint
+@app.get("/store")   # http://127.0.0.1:5000/store
+def get_stores():
+    return {"stores": stores}
+```
 
 In the Request Collection, we will add HTTP requests; each HTTP request typically comprises the following parts:
 
@@ -123,3 +149,5 @@ The Flask app will run, by default, on port 5000. If you have another (or the sa
 
 
 
+
+***
