@@ -4,6 +4,10 @@ Welcome back!
 
 We created our first REST API endpoint in the previous section, but before we let clients interact with the API, we must test the API to ensure that it functions as expected. This section will teach you how to test your REST API by sending HTTP requests and getting responses.
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Our%20First%20Endpoint-1.png" width="1080"height="425">
+</p>
+
 
 ### There are two fundamental ways to test the API:  
 
@@ -94,6 +98,17 @@ Authorization: Bearer <token>
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Flask%20run%20APP-1.png">
 </p>
 
+### Note:
+The Flask app will run, by default, on port 5000. If you have another (or the same) app already running, you will get an error because the port will be 'busy.' If you encounter an error message, read it carefully and double-check that no other Flask applications are running on the same port.
+
+
+* Once your Flask app is running, you can hit "Send" on the Insomnia client, and you should see the JSON response coming back from your API!
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Response%20200%20status-1.png">
+</p>
+
+### You have completed your first REST API; if you did not encounter any problems and can see the response in JSON format. Now we can continue developing our REST API. Always remember to create new HTTP Requests in Insomnia and test our code as we progress!
 
 
 
