@@ -31,8 +31,9 @@ def get_stores():
 You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Side%20by%20side%20screen%20-2.png" width="1025" height="475">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Side%20by%20side%20screen%20-3.png" width="1200" height="500">
 </p>
+
 
 ## About this task:
 * We will receive data in JSON format from a client to create a store. For this tutorial, our client is the Insomnia client, but it could be another Python app, a JavaScript app, some mobile app, a web app, et cetera. 
@@ -165,15 +166,36 @@ POST http://127.0.0.1/5000/store
 </p>
 
 ## Results: 
-* Every response has a status code that tells the client whether the server was successful.
-* The most common status code is **`200`**, which means '**`OK`**.' That's what Flask returns by default, such as in the **`get_stores()`** function.
+* Our API returned a newly created store with an empty list and a status code of 201, which means created.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/POST%20HTTP%20REQUEST-%20Results-3.1.png" height="450">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results-%20New%20POST%20HTTP%20Request-1.png">
 </p>
 
-* However, we wanted to return a different status code using Flask; to achieve that, we had to define the code and make it the second output value of an endpoint function.
-* In **`create_store()`**, we return the code **`201`**, which means '**`Created`**.'
+* You can also go back to the **`/get all store data`** endpoint and hit send; you can see that the API returned two stores: the one we have already hard-coded in our list and the new one we have just created. 
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTP%20POST%2C%20Get%20all%20Data.png">
+</p>
+ 
+* Every response has a status code that tells the client whether the server was successful.
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTPS%20Results%20190623-4.png"width="1200" height="500">
+</p>
+
+* The most common status code is **`200`**, which means '**``OK``**.' That's also what Flask returns by default; you can see this in the ****`get_stores()`**** function, as shown in the above screenshot. 
+* However, we wanted our app to respond with a different status code using Flask; to achieve that, we had to define the code and make it the second output value of an endpoint function.
+* In the **`create_store()`**function, we return the code **`201`**, which means '**`Created`**.'
+
+### Note:
+* If we stop and restart our app and then get the stores again, that store we just created will not be there because Python lists do not persist between app runs. They just get deleted because they live in memory only.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store-%20Refreshed-1.png">
+</p>
+
+* That is the main reason for using a database instead of a Python list; and we will teach you how to do that in a coming section. 
+
+* Now that we have learned how to create stores; let us go ahead and create items in each store.
 
