@@ -31,7 +31,7 @@ def get_stores():
 You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Side%20by%20side%20screen%20-3.png" width="1200" height="500">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Side%20by%20side%20screen%20-3.png">
 </p>
 
 
@@ -181,7 +181,7 @@ POST http://127.0.0.1/5000/store
 * Every response has a status code that tells the client whether the server was successful.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTPS%20Results%20190623-4.png"width="1200" height="500">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTPS%20Results%20190623-4.png">
 </p>
 
 * The most common status code is **`200`**, which means '**``OK``**.' That's also what Flask returns by default; you can see this in the ****`get_stores()`**** function, as shown in the above screenshot. 
