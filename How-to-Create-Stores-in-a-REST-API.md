@@ -31,14 +31,13 @@ def get_stores():
 You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Side%20by%20side%20screen%20-3.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Side%20by%20side%20screen%20-4.2.png">
 </p>
-
 
 ## About this task:
 * We will receive data in JSON format from a client to create a store. For this tutorial, our client is the Insomnia client, but it could be another Python app, a JavaScript app, some mobile app, a web app, et cetera. 
 
-* We will use the information from the client to create a resource and call this resource (**``/store``**). Our client will send us the store **`name`**, and we will add it to the database (or Python list).
+* We will use the information from the client to create a resource and call this resource (**``/store``**). Our client will send us the store **`name`**, and we will add it to the database (in our case, a Python list).
 
 ```python
 stores = [
@@ -71,7 +70,7 @@ from flask import Flask, request
 ```python
 from flask import Flask, request
 ```
-2. Add the store endpoint (**`/store`**) to your current code  
+2. Add the store endpoint (**route**) (**`/store`**) to your current code  
 
 ```python
 @app.post("/store") 
@@ -145,43 +144,43 @@ To ensure your store endpoint functions as expected, create and send a new HTTP 
 POST http://127.0.0.1/5000/store
 ```
 
-2. Enter the title for this request; you can call it '**``/Create a new store``**.'
+2. Enter the title for this request; you can call it '**``/store Create a new store``**.'
 
-3. On the Request Body, select the JSON tab to enter the data; enter the name and the store name, as shown in the screenshot:
+3. On the Request Body, select the JSON tab to enter the data; the store name, as shown in the screenshot:
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Request%20Body%202.1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20POST%20Request%202806%20-1.png">
 </p>
 
 4. Remember to restart your app on the Visual Studio Code. 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Flask%20run%20APP-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Relaod%20the%20APP%20-%20Flask%20Run%20-1.png">
 </p>
 
 5. Now you can select the 'Send' tab to make a POST request. 
  
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Send%20HTTP%20Request.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Send%20New%20POST%20Request%20%202806-1.png">
 </p>
 
 ## Results: 
 * Our API returned a newly created store with an empty list and a status code of 201, which means created.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results-%20New%20POST%20HTTP%20Request-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20POST%20Request%20%20plus%20Status%20Code%20201%20-%202806%20-1.2.png">
 </p>
 
-* You can also go back to the **`/get all store data`** endpoint and hit send; you can see that the API returned two stores: the one we have already hard-coded in our list and the new one we have just created. 
+* You can also go back to the **`/store Get all store data`** endpoint and hit send; you can see that the API returned two stores: the one we have already hard-coded in our list and the new one we have just created. 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTP%20POST%2C%20Get%20all%20Data.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store%20Data%202806-1.png">
 </p>
  
 * Every response has a status code that tells the client whether the server was successful.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTPS%20Results%20190623-4.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTP%20POST%20RESULTs%20280623.4.2.png">
 </p>
 
 * The most common status code is **`200`**, which means '**``OK``**.' That's also what Flask returns by default; you can see this in the ****`get_stores()`**** function, as shown in the above screenshot. 
@@ -192,7 +191,7 @@ POST http://127.0.0.1/5000/store
 * If we stop and restart our app and then get the stores again, that store we just created will not be there because Python lists do not persist between app runs. They just get deleted because they live in memory only.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store-%20Refreshed-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Refresh%20the%20app%20and%20get%20all%20store%20data%20-1.png">
 </p>
 
 * That is the main reason for using a database instead of a Python list; and we will teach you how to do that in a coming section. 
