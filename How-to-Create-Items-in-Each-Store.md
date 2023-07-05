@@ -52,7 +52,8 @@ For example, it is better to make an item by going to **`POST /store/Kurro Store
 Here, we will add items to the store (Kurro Stores) that we hard-coded in the previous section; we will then create another new store and add more products to this new store. 
 
 ## Here are the steps for adding items to a store. 
-## Step 1: Write or create a route for your endpoint using the following steps: 
+
+## Step 1: Create a route and the function for your endpoint using these steps on your editor:
 
 1. Define a **`POST`** route using the '**`@app.post`**' decorator. Our route pattern will be (**`"/store/<string:name>/item"`**), which means it expects a store name as a parameter in the URL.
 
@@ -107,7 +108,8 @@ store["items"].append(new_item)
 ```python
 return {"message": "Store not found"}, 404
 ```
-9. Below is the code for this endpoint.
+
+9. Here’s the code for this endpoint.
 
 ```python
 # endpoint - Create Items within a store
