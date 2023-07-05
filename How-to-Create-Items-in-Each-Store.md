@@ -2,7 +2,7 @@
 This section will teach you how to create items within a store. 
 
 ## Here's how that's going to work:
-1. The client will send us the store name where they want us to add their new item.
+1. The client (Insomnia) will send us the **`store`** name where they want us to add their **new item**.
 2. They will also send us the **`name`** and **`price`** of the new item.
 3. We will go through the stores one at a time until we find the correct one (whose name matches what the user gave us).
 
@@ -53,7 +53,7 @@ Here, we will add items to the store (Kurro Stores) that we hard-coded in the pr
 
 ## Here are the steps for adding items to a store. 
 
-## Step 1: Create a route and the function for your endpoint using these steps on your editor:
+## **Step 1:** Create a route and the function for your endpoint using these steps on your editor:
 
 1. Define a **`POST`** route using the '**`@app.post`**' decorator. Our route pattern will be (**`"/store/<string:name>/item"`**), which means it expects a store name as a parameter in the URL.
 
@@ -126,7 +126,9 @@ def create_item(name):
 
 10. We will now use the Insomnia client to test our endpoint. Remember to restart your app before moving forward with the next step. Below are the steps to test your endpoint.
 
-## Step 2: Test Your Endpoint Using the Insomnia Client
+## **Step 2:** Test the functionality of your endpoint by using the Insomnia client.
+
+
 
 
 
