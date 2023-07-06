@@ -127,11 +127,62 @@ def create_item(name):
 10. We will now use the Insomnia client to test our endpoint. Remember to restart your app before moving forward with the next step. Below are the steps to test your endpoint.
 
 ## **Step 2:** Test the functionality of your endpoint by using the Insomnia client.
+We will use our route plus an HTTP POST method to create our endpoint. We will then use the URL from the client, the JSON body, and a POST request to create an item. Here are the steps to create items using an HTTP POST request method. 
+
+1. Enter the URL and the Request Body with the name and the price of the item to be added to the Kurro Stores. 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20Items%20in%20store%200607-1%20URL%20plus%20Request%20Body.png">
+</p>
+
+
+2. Hit the send and observe the status code
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20Items%20in%20store%20-%20Status%20Code%20and%20Message%200607-1.png">
+</p>
+
+
+3. Create another store that you will use to add new items
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%200607-1.png">
+</p>
+
+4. Successfully created another store
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%20-%20Status%20Code%20and%20Message%200607-1.png">
+</p>
+
+5. Add items to the new store you have just created
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%200607-1.png">
+</p>
+
+6. Observe the success status 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%20-%20Status%20code%20and%20Message%200607-1.png">
+</p>
+
+7. Get all the store, this will return all the store and the items added to the store. The first store hard coded store will return two stores, and the new store will have one item added to it. 
+
+7.1
+
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store%20Data%200607%20-2.png">
+</p>
 
 
 
+8. Observe also the interaction between your app and the client 
 
-
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/VS%20Code%20-%20Status%20Codes%200607-3.png">
+</p>
 
 
 
