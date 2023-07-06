@@ -129,6 +129,16 @@ def create_item(name):
 ## **Step 2:** Test the functionality of your endpoint by using the Insomnia client.
 We will use our route plus an HTTP POST method to create our endpoint. We will then use the URL from the client, the JSON body, and a POST request to create an item. Here are the steps to create items using an HTTP POST request method. 
 
+### Pre-requisite
+
+* Dynamic URL Parameter: **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**
+
+* Request Body: Required.
+
+* Resource: POST/store/<string:name>/item Create item
+
+### Here are the steps to make a POST request to create an item
+
 1. Enter the URL and the Request Body with the name and the price of the item to be added to the Kurro Stores. 
 
 </p align="center">
@@ -168,8 +178,6 @@ We will use our route plus an HTTP POST method to create our endpoint. We will t
 </p>
 
 7. Get all the store, this will return all the store and the items added to the store. The first store hard coded store will return two stores, and the new store will have one item added to it. 
-
-7.1
 
 
 </p align="center">
