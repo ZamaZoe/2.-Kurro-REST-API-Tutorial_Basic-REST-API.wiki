@@ -53,7 +53,7 @@ Here, we will add items to the store (Kurro Stores) that we hard-coded in the pr
 
 ## Here are the steps for adding items to a store. 
 
-## **Step 1:** Create a route and the function for your endpoint using these steps on your editor:
+## **Step 1:** Create a route and code your endpoint using these steps in your editor::
 
 1. Define a **`POST`** route using the '**`@app.post`**' decorator. Our route pattern will be (**`"/store/<string:name>/item"`**), which means it expects a store name as a parameter in the URL.
 
@@ -86,7 +86,7 @@ for store in stores:
         if store["name"] == name:
 ```
 
-5. If a store with the same name is present, it will create a new dictionary containing two keys: **`"name"`** and **`"price"`** from the request data.
+5. If a store with the same name is present, it will create a new dictionary containing two keys, **`"name"`** and **`"price"`**, from the request data.
 
 ```python
 new_item = {"name": request_data["name"], "price": request_data["price"]}
@@ -176,7 +176,7 @@ The server will respond with an appropriate HTTP status code of **`201`**, indic
 
 ### Follow the steps below to create a new store and add items to it:
 1. Let us go back to the endpoint we used to create the store.
-2. On the Request Body, select JSON and enter the store's name, and hit the send tab.
+2. On the Request Body, select JSON, enter the store's name, and hit the 'Send' tab.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%200607-1.png">
@@ -265,4 +265,10 @@ def create_item(name):
 ```
 
 # Conclusion
+1. If the client provides a valid store name in the URL, there will not be a **`"404, store not found"`** error message.
+2. When the For loop reaches '**`return new_item, 201`**,' the function will terminate.
+3. If the store does not exist, the for loop will iterate through all the stores and return an error message.
+4. So we don't need the '**`if/else`**' statements to check whether the store exists or doesn't exist before we return this message '**`return {"message": "Store not found"}, 404`**.'
+5. There are other aspects of design that we have not addressed in this API; for example, what happens if the user sends us incorrect data or if two stores have the same name? Numerous errors are likely to occur. But you will learn about those complications as we go through the tutorial.
 
+### You have successfully learned how to add items to a particular store. The upcoming section will show you how to retrieve a specific store and its products.
