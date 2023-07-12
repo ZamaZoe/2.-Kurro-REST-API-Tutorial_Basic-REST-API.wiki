@@ -53,7 +53,7 @@ Here, we will add items to the store (Kurro Stores) that we hard-coded in the pr
 
 ## Here are the steps for adding items to a store. 
 
-## **Step 1:** Create a route and code your endpoint using these steps in your editor::
+## **Step 1:** Create a route and code your endpoint using these steps in your editor:
 
 1. Define a **`POST`** route using the '**`@app.post`**' decorator. Our route pattern will be (**`"/store/<string:name>/item"`**), which means it expects a store name as a parameter in the URL.
 
