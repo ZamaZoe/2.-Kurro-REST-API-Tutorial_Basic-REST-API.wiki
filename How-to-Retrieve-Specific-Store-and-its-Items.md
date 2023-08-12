@@ -13,6 +13,8 @@ def get_stores():
 
 This section will teach us how to retrieve a particular store and its items using URL parameters. We will code two endpoints, one for retrieving an individual store and another for retrieving products in a store. We will use the Insomnia Client to test the functionality of these endpoints. Here are the steps to retrieve a specific store and its items:
 
+# Pre-requisite 
+
 #  The Steps to Retrieve a Specific Store and Its Items
 
 ### **Step 1**: Use the following steps to define an endpoint (HTTP GET Request) for retrieving store information based on the name provided in the URL:
@@ -131,6 +133,7 @@ Here, you will begin by creating an endpoint and then test the functionality of 
 4. To retrieve a specific store, select the '**`Send`**' tab. The server will receive the request and return a message in JSON format.
 
 ### Results: 
+The server returned a successful HTTP status code of '**`200 OK`**,' containing the store information (**`items`**) and the store name (**Kurro Stores**).
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results%20-%20Retrieve%20a%20Specific%20Store%20070823-1.png">
@@ -138,7 +141,6 @@ Here, you will begin by creating an endpoint and then test the functionality of 
 
 
 ### Step 3.2: Create an endpoint for retrieving a specific store and its items.
-Now, let us create an endpoint for retrieving a store and its items.
 
 1. To create an endpoint for retrieving a specific store with its items, click the '**`GET /store/<name>`**' endpoint and select the 'Duplicate' tab. Alternatively, type '**`CTRL + D`**' on your keyboard.
 
@@ -161,14 +163,24 @@ Now, let us create an endpoint for retrieving a store and its items.
 4. Select the '**`Send`**' tab to retrieve a specific store and its items. The server will receive the request and return a message in JSON format.
 
 ### Results: 
-1. 
+1. Again, the server returned a successful HTTP status code of '**`200 (OK)`**,' containing only the **`items`** from **`Kurro Stores`**.
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results%20-%20Retrieve%20a%20Specific%20Store%20and%20its%20items%20-1.v2.png">
 </p>
 
 
-2. Get all store data
+2. For the '**`Get all store data`**' request, the server returned a successful HTTP status code of '**`200 (OK)`**' containing stores (Kurro Stores) and items (store information).
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store%20Data%20080823.v1.png">
 </p>
+
+# Conclusion
+
+1. The two endpoints are similar, so this exercise's primary goal is to show you the various requests you can make with the API.
+
+2. It is advisable to return a dictionary instead of a list, even for a single object, as dictionaries offer more flexibility when you need to expand the code later.
+3. Here is the link with the [Complete Code - Basic REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/Complete-Code-%E2%80%90-Basic-REST-API)
+
+
