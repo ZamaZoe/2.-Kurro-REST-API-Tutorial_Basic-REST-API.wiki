@@ -1,8 +1,8 @@
 # Introduction
-
-
-
-
+* the organization of the code
+* the sections of the tutorial will deep dive
+* simplicity of this basic REST API
+* Gradually develop the code to give in depth understanding that will help you to independently build REST API
 
 ***
 Here is the final code for our REST API.
