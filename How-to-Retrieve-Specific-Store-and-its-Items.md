@@ -14,6 +14,11 @@ def get_stores():
 This section will teach us how to retrieve a particular store and its items using URL parameters. We will code two endpoints, one for retrieving an individual store and another for retrieving products in a store. We will use the Insomnia Client to test the functionality of these endpoints. Here are the steps to retrieve a specific store and its items:
 
 # Pre-requisite 
+You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Side%20by%20side%20screen%20-4.2.png">
+</p>
 
 #  The Steps to Retrieve a Specific Store and Its Items
 
