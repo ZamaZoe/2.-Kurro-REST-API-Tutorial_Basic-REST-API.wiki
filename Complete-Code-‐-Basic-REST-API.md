@@ -1,6 +1,11 @@
 # Introduction
 
-Here is the final code for our REST API. 
+
+
+
+
+***
+Here is the final code for our REST API.
 
 ```python 
 from flask import Flask, request
@@ -9,21 +14,22 @@ app = Flask(__name__)
 
 stores = [
     {
-        "name": "My Store",
+        "name": "Kurro Stores",
         "items": [
             {
-                "name": "Chair",
-                "price": 15.99
+                "name": "iMac",
+                "price": 37.99
             }
         ]
     }
 ]
 
+# Get all store data
 @app.get("/store")
 def get_stores():
     return {"stores": stores}
 
-
+# Create a store
 @app.post("/store")
 def create_store():
     request_data = request.get_json()
@@ -31,7 +37,7 @@ def create_store():
     stores.append(new_store)
     return new_store, 201
 
-
+# Create items in a store
 @app.post("/store/<string:name>/item")
 def create_item(name):
     request_data = request.get_json()
@@ -43,6 +49,7 @@ def create_item(name):
     return {"message": "Store not found"}, 404
 
 
+# Get a specific store
 @app.get("/store/<string:name>")
 def get_store(name):
     for store in stores:
@@ -50,7 +57,7 @@ def get_store(name):
             return store
     return {"message": "Store not found"}, 404
 
-
+# Get items based on the store name
 @app.get("/store/<string:name>/item")
 def get_item_in_store(name):
     for store in stores:
