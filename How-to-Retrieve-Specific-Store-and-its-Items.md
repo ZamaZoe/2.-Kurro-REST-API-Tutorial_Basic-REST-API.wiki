@@ -183,8 +183,7 @@ The server returned a successful HTTP status code of '**`200 OK`**,' containing 
 
 # Conclusion
 
-1. The two endpoints are similar, so this exercise's primary goal was to show you the various requests you can make with the API.
-
+1. The two endpoints are similar, so this exercise's primary goal was to show you the various requests you can make with the API
 2. It is advisable to return a dictionary instead of a list, even for a single object, as dictionaries offer more flexibility when you need to expand the code later.
 3. Here is the link with the [Complete Code - Basic REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/Complete-Code-%E2%80%90-Basic-REST-API)
 
