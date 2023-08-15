@@ -28,7 +28,6 @@ stores = [
 def get_stores():
     return {"stores": stores}
 
-
 # Create a new store
 @app.post("/store")
 def create_store():
