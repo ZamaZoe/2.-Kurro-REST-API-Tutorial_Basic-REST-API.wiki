@@ -1,13 +1,11 @@
 # Introduction
-* the organization of the code
-* the sections of the tutorial will deep dive
-* simplicity of this basic REST API
-* Gradually develop the code to give in depth understanding that will help you to independently build REST API
+Welcome back!
+
+Congratulations on finishing your first REST API. We will gradually build our REST API; to prevent restarting the app repeatedly during endpoint testing, we will move our project to a database. But before we move to the next section, here is the complete code for our basic REST API.
 
 ***
-Here is the final code for our REST API.
 
-```python 
+```python
 from flask import Flask, request
 
 app = Flask(__name__)
@@ -24,12 +22,14 @@ stores = [
     }
 ]
 
+
 # Get all store data
 @app.get("/store")
 def get_stores():
     return {"stores": stores}
 
-# Create a store
+
+# Create a new store
 @app.post("/store")
 def create_store():
     request_data = request.get_json()
@@ -37,7 +37,7 @@ def create_store():
     stores.append(new_store)
     return new_store, 201
 
-# Create items in a store
+# Create item within a store
 @app.post("/store/<string:name>/item")
 def create_item(name):
     request_data = request.get_json()
@@ -48,8 +48,7 @@ def create_item(name):
             return new_item, 201
     return {"message": "Store not found"}, 404
 
-
-# Get a specific store
+# Retrieve a specific store
 @app.get("/store/<string:name>")
 def get_store(name):
     for store in stores:
@@ -57,7 +56,7 @@ def get_store(name):
             return store
     return {"message": "Store not found"}, 404
 
-# Get items based on the store name
+# Retrieve items within a store
 @app.get("/store/<string:name>/item")
 def get_item_in_store(name):
     for store in stores:
@@ -65,3 +64,7 @@ def get_item_in_store(name):
             return {"items": store["items"]}
     return {"message": "Store not found"}, 404
 ```
+
+***
+
+Let's move our project to the database now. Click on this link to access the following section of the tutorial: [Introduction to Docker ](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction-to-Docker/wiki/Introduction-to-Docker)
