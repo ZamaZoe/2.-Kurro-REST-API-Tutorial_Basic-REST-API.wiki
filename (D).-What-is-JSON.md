@@ -71,4 +71,4 @@ Therefore, it takes up fewer bytes because there are no spaces in between, so it
 
 That's the essence of what JSON is. A long string with a specific format can include strings, numbers, boolean, lists, and other sub-objects; that is how clients and APIs often communicate.
 
-Here's the link to the following section of the tutorial: 
+Here's the link to the following section of the tutorial: [Getting Started with Insomnia](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(E).-Getting-Started-with-Insomnia)
