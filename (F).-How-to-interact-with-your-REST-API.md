@@ -2,7 +2,7 @@
 
 Welcome back!
 
-We created our first REST API endpoint in the previous section, but before we let clients interact with the API, we must test the API to ensure that it functions as expected. This section will teach you how to test your REST API by sending HTTP requests and getting responses.
+In the previous section, we created our first REST API endpoint. However, we must test it before allowing clients to interact with it to ensure that it functions as intended. This section will teach you how to test your REST API by sending HTTP requests and receiving responses. Here's the code from our last session:
 
 ```python
 from flask import Flask
@@ -36,66 +36,69 @@ Exploratory testing allows us to interact with the API and validate its behavior
 
 
 # Pre-requisite for testing the API
-To test our REST API using Insomnia, we must first install it on our machine. You can get Insomnia from its website ([insomnia.rest](https://insomnia.rest)) and install it based on your operating system.
+Before testing our REST API using Insomnia, we must install it on our machine. You can get Insomnia from its website ([insomnia.rest](https://insomnia.rest)) and install it based on your device's operating system.
+
 
 # The Steps to test and interact with the REST API
-## Step 1: Create a project for this tutorial
+## **Step 1**: Use the following steps to create a project for this tutorial:
 
-* Open the Insomnia client.
+1. Open the Insomnia client.
 
-* Navigate to the home button, then personal projects, and to **create a new project**, click the plus (**+**) sign on the projects tab.
+2. Navigate to the home button, then personal projects, and to **create a new project**, click the plus (**`+`**) sign on the projects tab.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/create%20new%20project-1.png">
 </p>
 
-* You can call this project 'REST API Tutorial.'
+3. You can call this project 'REST API Tutorial.'
 
-## Step 2: Create a new Request Collection
+## **Step 2**: Use the following steps to create a new Request Collection:
 
-* Navigate to the far right corner, select the Create tab, and in a dropdown list, select 'Request Collection.'
+1. Navigate to the far right corner, select the Create tab, and in a dropdown list, select 'Request Collection.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Create%20Request%20Collection-2.png">
 </p>
 
-* You can call this collection '**Stores REST API**.'
+2. You can call this collection '**Stores REST API**.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Create%20Request%20Collection-%20Stores%20REST%20API-1.png">
 </p>
 
-## Step 3: Create your first request, `GET/store`.
+## **Step 3**: Use the following steps to create your first HTTP request, '**`GET/store`**':
 
-We will begin by making a **`GET`** request to the API to align with our first defined endpoint to retrieve the stores.
+We will begin by making a '**`GET`**' request to the API to align with our first defined endpoint to retrieve the stores. Here's the code for our first endpoint:
 
 ```python
 
-# Our first endpoint
+# Our first endpoint - Get all store data
 @app.get("/store")   # http://127.0.0.1:5000/store
 def get_stores():
     return {"stores": stores}
 ```
 
-In the Request Collection, we will add HTTP requests; each HTTP request typically comprises the following parts:
+Before we make the HTTP requests in the Request Collection, let us first define what makes up a typical HTTP request:
 
 1. **Request Line:** The first line of an HTTP request, which includes the ****HTTP method****, **target URL**, **endpoint**, and **version**, for example, 
+
 ```python
  GET http://127.0.0.1:5000/store
 ```
 
-2. **Request Headers:** offer additional information about the request context that the server can use to tailor responses. Some common headers include:
+2. **Request Headers:** Offer additional information about the request context that the server can use to tailor responses.  Some standard headers include:
+
 ```
 Host: www.api.kurro.com
 Content-Type: application/json
 Authorization: Bearer <token>
 ```
 
-3. **Request Body (Optional):** The request body contains additional data, usually sent along with the request. You can use the request body when making requests with methods like **`POST`** or **`PUT`** to send data to the server. The presence or absence of a request body depends on the specific HTTP method being used and the server.
+3. **Request Body (Optional):** The request body contains additional data, usually sent along with the request. You can use the request body when making requests with methods like **`POST`** or **`PUT`** to send data to the server. The presence or absence of a request body depends on the specific server and the HTTP method used.
 
-### Here are the steps to create an HTTP request
+## Here are the steps to create your first HTTP request, '**`GET/store`**':
 
-* To make a request, begin by selecting the plus (+) sign, and in a dropdown list, select the 'HTTP Request' tab. Alternatively, enter 'CTRL+N' from the keyboard.
+* To make a request, begin by selecting the plus (**`+`**) sign, and in a dropdown list, select the 'HTTP Request' tab. Alternatively, enter '**`CTRL+N`**' from the keyboard.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request-2.png">
