@@ -27,15 +27,15 @@ def get_stores():
     return {"stores": stores}
 ```
 
-### There are two fundamental ways to test the API:  
+### There are two fundamental ways to test the API  
 
 1. You can use manual exploratory testing.
 2. You can use automated tests. 
 
-Exploratory testing allows us to interact with the API and validate its behavior. The first step is to conduct exploratory testing and then automate those manual tests. This tutorial solely focuses on exploratory testing. We will use Insomnia, a user-friendly HTTP client, for sending and receiving requests.
+Exploratory testing allows us to interact with the API and validate its behavior; the first step is to conduct exploratory testing and then automate those manual tests. This tutorial solely focuses on exploratory testing; we will use Insomnia, a user-friendly HTTP client, for sending and receiving requests.
 
 # Pre-requisite for testing the API
-Before testing our REST API using Insomnia, we must install it on our machine. You can get Insomnia from its website ([insomnia.rest](https://insomnia.rest)) and install it based on your device's operating system.
+Before testing our REST API using Insomnia, we must install it on our machine; you can get Insomnia from its website ([insomnia.rest](https://insomnia.rest)) and install it based on your device's operating system.
 
 
 # The Steps to test and interact with the REST API
@@ -91,7 +91,7 @@ Before we make the **HTTP requests** in the Request Collection, let us first def
  GET http://127.0.0.1:5000/store
 ```
 
-2. **Request Headers:** Offer additional information about the request context that the server can use to tailor responses. Some standard headers include Host, content type, and authorization.
+2. **Request Headers:** Offer additional information about the request context that the server can use to tailor responses; some standard headers include Host, content type, and authorization.
 
 ```
 Host: www.api.kurro.com
@@ -123,13 +123,13 @@ Authorization: Bearer <token>
 4. You can call this request '**`/store Get all store data`**.'
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20store%20data.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20store%20data.v1-1.png">
 </p>
 
 4. Enter the Base URL (**`http://127.0.0.1:5000`**) and include the endpoint (**`/store`**) we will use for our request.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Enter%20the%20Base%20URL.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20store%20data-2.png">
 </p>
 
 5. After finishing, confirm that your Flask application is running. Remember to activate your virtual environment before running the app.
@@ -144,7 +144,7 @@ Authorization: Bearer <token>
 * Once your Flask app is up and running, send a request using the Insomnia client, and you can see the JSON response from your API.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Response%20200%20status-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20store%20data-%20Results-2.png">
 </p>
 
 ## Conclusion
