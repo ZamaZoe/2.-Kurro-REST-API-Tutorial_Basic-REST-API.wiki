@@ -58,7 +58,7 @@ Before testing our REST API using Insomnia, we must install it on our machine; y
 
 ## **Step 2**: Use the following steps to create a new Request Collection:
 
-1. Navigate to the far right corner, select the **Create** tab, and in a dropdown list, select '**Request Collection**.'
+1. Navigate to the far-right corner, select the **Create** tab, and in a dropdown list, select '**Request Collection**.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Create%20Request%20Collection-2.png">
@@ -71,7 +71,7 @@ Before testing our REST API using Insomnia, we must install it on our machine; y
 </p>
 
 
-## **Step 3**: Use the following steps to create your first HTTP request:'**` GET/store`**'
+## **Step 3**: Use the following steps to create your first HTTP request:**`GET/store`**
 
 We will make a '**`GET`**' request to the API to retrieve the stores using our first defined endpoint. Here's the code for our first endpoint:
 
@@ -91,7 +91,7 @@ Before we make the **HTTP requests** in the Request Collection, let us first def
  GET http://127.0.0.1:5000/store
 ```
 
-2. **Request Headers:** Offer additional information about the request context that the server can use to tailor responses; some standard headers include Host, content type, and authorization.
+2. **Request Headers:** Offer additional information about the request context that the server can use to tailor responses; some standard headers include `Host`, `Content-Type`, and `Authorization`.
 
 ```
 Host: www.api.kurro.com
