@@ -151,7 +151,7 @@ Authorization: Bearer <token>
 
 You have completed your first REST API; if you did not encounter any problems and can see the response in JSON format. Now we can continue developing our REST API. Always remember to create new HTTP Requests in Insomnia and test our code as we progress!
 
-To move on to the next section of the tutorial, use this link:[How to Create Stores within a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(G).-How-to-Create-Stores-in-a-REST-API).
+To move on to the next section of the tutorial, use this link: [How to Create Stores within a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(G).-How-to-Create-Stores-in-a-REST-API).
 
 
 
