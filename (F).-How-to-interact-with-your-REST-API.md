@@ -52,7 +52,7 @@ Before testing our REST API using Insomnia, we must install it on our machine; y
 3. You can call this project '**REST API Tutorial**.'
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/create%20new%20project-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Rename%20the%20Project%20-%20REST%20API%20Tutorial%20040923.png">
 </p>
 
 
@@ -61,13 +61,13 @@ Before testing our REST API using Insomnia, we must install it on our machine; y
 1. Navigate to the far-right corner, select the **Create** tab, and in a dropdown list, select '**Request Collection**.'
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Create%20Request%20Collection-2.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Create%20a%20new%20Request%20Collection%20040923.png">
 </p>
 
 2. You can call this collection '**Stores REST API**.'
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Create%20Request%20Collection-%20Stores%20REST%20API-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Enter%20the%20title%20of%20the%20Request%20Collection%20040923.png">
 </p>
 
 
@@ -101,7 +101,7 @@ Authorization: Bearer <token>
 
 3. **Request Body (Optional)**: The request body contains additional data, usually sent along with the request. You can use the request body when making requests with methods like **`POST`** or **`PUT`** to send data to the server. The presence or absence of a request body depends on the specific server and the HTTP method used.
 
-## Here are the steps to create your first HTTP request, '**`GET/store`**':
+## Here are the steps to create your first HTTP request, **`GET/store`**:
 1. To make a request, click on the project you created and then click the Request Collection.
 
 </p align="center">
@@ -111,13 +111,13 @@ Authorization: Bearer <token>
 2. Select the plus (**`+`**) sign next to the **Filter** tab, and in a dropdown list, select the '**`HTTP Request`**' tab. Alternatively, enter '**`CTRL+N`**' from the keyboard.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request-2.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Create%20New%20HTTP%20Request%20040923.png">
 </p>
 
 3. To enter the title of your request, double-click the '**New Request**' tab. Keep the method as **`GET`**.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Enter%20the%20Request%20name%20-2.1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Enter%20the%20Request%20Title%20040923.png">
 </p>
 
 4. You can call this request '**`/store Get all store data`**.'
@@ -135,7 +135,7 @@ Authorization: Bearer <token>
 5. After finishing, confirm that your Flask application is running. Remember to activate your virtual environment before running the app.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Flask%20run%20APP-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Running%20the%20Flask%20APP.png">
 </p>
 
 ### Results:
