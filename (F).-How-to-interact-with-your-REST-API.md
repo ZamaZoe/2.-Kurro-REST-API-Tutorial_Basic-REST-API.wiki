@@ -32,10 +32,10 @@ def get_stores():
 1. You can use manual exploratory testing.
 2. You can use automated tests. 
 
-Exploratory testing allows us to interact with the API and validate its behavior; the first step is to conduct exploratory testing and then automate those manual tests. This tutorial solely focuses on exploratory testing; we will use Insomnia, a user-friendly HTTP client, for sending and receiving requests.
+Exploratory testing allows us to interact with the API and validate its behavior. The first step is to conduct exploratory testing and then automate those manual tests. This tutorial solely focuses on exploratory testing; we will use Insomnia, a user-friendly HTTP client, for sending and receiving requests.
 
 # Pre-requisite for testing the API
-Before testing our REST API using Insomnia, we must install it on our machine; you can get Insomnia from its website ([insomnia.rest](https://insomnia.rest)) and install it based on your device's operating system.
+Before testing our REST API using Insomnia, we must install it on our machine. You can get Insomnia from its website ([insomnia.rest](https://insomnia.rest)) and install it based on your device's operating system.
 
 
 # The Steps to test and interact with the REST API
