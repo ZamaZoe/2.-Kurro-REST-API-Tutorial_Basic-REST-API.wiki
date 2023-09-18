@@ -95,7 +95,7 @@ new_store = {"name": request_data["name"], "items": []}
  stores.append(new_store)
 ```
 
-6. Finally, we return the newly created **`store`** with an empty list (**`[]`**) and an HTTP status code of **`201`**. That serves as a success message to tell our client (Insomnia) that we have successfully added the **`store`** to the REST API.
+6. Finally, our app returns a newly created **`store`** with an empty list (**`[]`**) and an HTTP status code of **`201`**. That serves as a success message to tell our client (Insomnia) that we have successfully added the **`store`** to the REST API.
 
 ```python
 return new_store, 201
@@ -145,7 +145,7 @@ def create_store():
     return new_store, 201
 ```
 
-9. We will now use the Insomnia client to test and ensure our endpoint functions as expected by creating and sending a new HTTP POST request. 
+9. We will now use the Insomnia client to test and ensure our endpoint functions as expected by creating and sending a new HTTP **`POST`** request. 
 10. Remember to restart your app before moving forward with the next step.
 
 </p align="center">
@@ -156,9 +156,9 @@ def create_store():
 We will use our route (**`"/store"`**) plus an HTTP `POST` method to create our endpoint. 
 
 ### Pre-requisite
-1. **Base URL**: **`POST`** http://127.0.0.1:5000/store
+1. **Base URL**: **`POST`** http://127.0.0.1:5000/store.
 2. **Request Body**: Prepare the data you will include in the request body. In this section, you will enter the store's name.
-3. **Resource name (route)**: **`POST/store Create a new store`**
+3. **Resource name (route)**: **`POST/store Create a new store`**.
 
 ### Here are the steps to create a new store using the **`HTTP POST`** request method:
 1. To make a new **`HTTP request`** on the Insomnia client, navigate to the Request Collection, click the plus sign (**`+`**), and select the '**` HTTP Request`**' tab. Alternatively, type '**`Ctrl + N`**' from the keyboard.
@@ -206,7 +206,7 @@ We will use our route (**`"/store"`**) plus an HTTP `POST` method to create our 
 </p>
 
 ## Results: 
-1. Our API returned a newly created store with an empty list and a status code of 201, which means created.
+1. Our API returned a newly created store with an empty list and a status code of **`201`**, which means created.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20POST%20Request%20%20plus%20Status%20Code%20201%20-%202806%20-1.2.png">
@@ -218,16 +218,16 @@ We will use our route (**`"/store"`**) plus an HTTP `POST` method to create our 
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results%20-%20How%20to%20Create%20080923.png">
 </p>
  
-## Conclusion: 
+# Conclusion: 
 1. Every response has a status code that tells the client whether the server was successful.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTP%20POST%20RESULTs%20280623.4.2.png">
 </p>
 
-2. The most common status code is **`200`**, which means **`OK`**. Flask usually returns the same status code by default, you will notice that the `get_stores () ` function from the first endpoint we created returns the same 200 (OK) status code.
-3. We also wanted the app to show a different status code using Flask. To do this, we defined the code and made it the second output of an endpoint function.
-4. Our function for this endpoint, '**`def create_store()`**:,' returns a tailored response success message with a status code of **`201 (OK)`**, which means 'Created.'
+2. The most common status code is **`200`**, which means **`OK`**. Flask usually returns the same status code by default, you will notice that the `get_stores () ` function from the first endpoint we created returns the same **`200`** (**`OK`**) status code.
+3. We wanted the app to show a different status code using Flask. To do this, we defined the code and made it the second output of an endpoint function.
+4. Therefore, our function for this endpoint, '**def create_store()**:', returned a customized response success message with a status code of **201 (OK)**, which signifies 'Created'.
 5. If we restart our app and make another **`GET`** HTTP request, the store we created won't appear because Python lists don't persist between app runs. They just get deleted because they live only in memory.
 
 </p align="center">
