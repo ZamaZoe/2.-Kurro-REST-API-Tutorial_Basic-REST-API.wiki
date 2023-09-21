@@ -1,7 +1,48 @@
-# Introduction
-This section will teach you how to create items within a store. 
+#Introduction
+Welcome back!
 
-## Here's how that's going to work:
+This section will teach you how to create items within a store. Again, we will continue to expand and develop our current code.
+
+```python
+from flask import Flask, request
+
+app = Flask(__name__)
+
+stores = [
+    {
+        "name": "Kurro Stores",
+        "items": [
+            {
+                "name": "iMac",
+                "price": 37.99
+                }
+            ]
+        }
+    ]
+
+
+# Our first endpoint - Get all store data
+@app.get("/store")   # http://127.0.0.1:5000/store
+def get_stores():
+    return {"stores": stores}
+
+# endpoint - Create a new store
+@app.post("/store") 
+def create_store():
+    request_data = request.get_json()
+    new_store = {"name": request_data["name"], "items": []}
+    stores.append(new_store)
+    return new_store, 201
+```
+
+# Pre-requisite for this section
+You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
+
+</p align="center">
+< img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Pre-requisite%20210923.1.png">
+</p>
+
+# Here's how that's going to work:
 1. The client (Insomnia) will send us the **`store`** name where they want us to add their **new item**.
 2. They will also send us the **`name`** and **`price`** of the new item.
 3. We will go through the stores one at a time until we find the correct one (whose name matches what the user gave us).
@@ -21,28 +62,22 @@ stores = [
 ```
 4. We will append a new item dictionary to that store's **`items`**.
 
-## The Ways of Obtaining Client Data 
-In a RESTful API, there are multiple ways of receiving client data. The specific approach depends on the requirements and design of the API. [Here are some common ways of receiving client data in a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/The-Ways-of-Receiving-Client-Data-in-a-REST-API/_edit). 
+# How to Obtain Client Data from the REST API
+* A RESTful API offers several methods for receiving client data. The specific approach depends on the requirements and design of the API.
+* Previously, we received client data in a JSON body (**`Request Body`**), which enabled us to create the [store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-Create-Stores-in-a-REST-API) endpoint.
+* How the client sends their data to us determines how we will code a route for that endpoint.
+* For this request, the client will send us data in two ways: in a **`Request Body`** and **`Dynamic URL`** Parameters.
+* The following link provides further information on the typical techniques for retrieving client data from a REST API: [Common ways of receiving client data in a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/The-Ways-of-Receiving-Client-Data-in-a-REST-API/_edit). 
 
+## What are the characteristics of a dynamic URL?
+### Here are a couple of examples of dynamic URLs:
 
-Previously, we received client data in a JSON body (**Request Body**), which enabled us to create the **[store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-Create-Stores-in-a-REST-API)** endpoint. How the client sends their data to us determines how we will code a route for this endpoint. For this request, the client will send us data in two ways: in a **Request Body** and in a **Dynamic URL Parameters**. 
+1. **`/store/Kurro Stores/item`**
+2. **`/store/another-store/item`**
+3. **`/store/a/item`**
 
-### What does a dynamic URL look like?
-#### Here are a couple of examples:
+In these three URLs, the store's name is **`Kurro Stores`**, **`another store`**, and **`a`**. 
 
-**`/store/Kurro Stores/item`**
-
-**`/store/another-store/item`**
-
-**`/store/a/item`**
-
-In those three URLs, the '**`store name`**' was:
-
-**`Kurro Stores`**
-
-**`another-store`**
-
-**`a`**
 
 Now, we can use Flask to define dynamic endpoints for our routes, and then we can retrieve the value that the client puts in the URL. This allows us to create URLs that make interacting with them more natural. 
 
