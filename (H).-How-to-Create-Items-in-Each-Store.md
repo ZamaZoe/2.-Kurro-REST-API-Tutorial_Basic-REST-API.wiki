@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 Welcome back!
 
 This section will teach you how to create items within a store. Again, we will continue to expand and develop our current code.
