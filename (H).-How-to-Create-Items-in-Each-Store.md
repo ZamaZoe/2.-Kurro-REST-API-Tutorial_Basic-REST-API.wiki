@@ -39,7 +39,7 @@ def create_store():
 You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
 
 </p align="center">
-< img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Pre-requisite%20210923.1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Pre-requisite%20210923.1.png">
 </p>
 
 # Here's how that's going to work:
@@ -67,9 +67,9 @@ stores = [
 * Previously, we received client data in a JSON body (**`Request Body`**), which enabled us to create the [store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-Create-Stores-in-a-REST-API) endpoint.
 * How the client sends their data to us determines how we will code a route for that endpoint.
 * For this request, the client will send us data in two ways: in a **`Request Body`** and **`Dynamic URL`** Parameters.
-* The following link provides further information on the typical techniques for retrieving client data from a REST API: [Common ways of receiving client data in a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/The-Ways-of-Receiving-Client-Data-in-a-REST-API/_edit). 
+* The following link provides further information on the typical techniques for retrieving client data from a REST API: [Common ways of receiving client data from a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/The-Ways-of-Receiving-Client-Data-in-a-REST-API/_edit). 
 
-## What are the characteristics of a dynamic URL?
+## What does a dynamic URLs look like?
 ### Here are a couple of examples of dynamic URLs:
 
 1. **`/store/Kurro Stores/item`**
@@ -78,10 +78,7 @@ stores = [
 
 In these three URLs, the store's name is **`Kurro Stores`**, **`another store`**, and **`a`**. 
 
-
-Now, we can use Flask to define dynamic endpoints for our routes, and then we can retrieve the value that the client puts in the URL. This allows us to create URLs that make interacting with them more natural. 
-
-For example, it is better to make an item by going to **`POST /store/Kurro Stores/item`** rather than going to **`POST /add-item`** and then passing in the store name in the JSON body. Below are the steps to define the dynamic endpoint for our route:
+Flask enables us to define dynamic endpoints and get client information from URLs directly. That allows us to make more intuitive URLs for users. For example, it is better to make an item by going to **` POST /store/Kurro Stores/item`** rather than going to **` POST /add items** and then passing in the store name in the JSON body. Below are the steps to create items within a store using a dynamic URL:
 
 #  The Steps to Create Items within a Store
 Here, we will add items to the store (Kurro Stores) that we hard-coded in the previous section; we will then create another new store and add more products to this new store. 
@@ -245,8 +242,6 @@ The server responds with an appropriate HTTP status code of **`201`**, indicatin
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store%20Data%200607%20-2.png">
 </p>
-
-
 
 5.  Our app shows successful interactions with our client (Insomnia).
 
