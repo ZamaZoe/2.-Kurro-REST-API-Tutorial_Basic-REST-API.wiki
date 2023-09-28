@@ -42,7 +42,7 @@ You must have Visual Studio Code and Insomnia client screens placed side by side
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Pre-requisite%20210923.1.png">
 </p>
 
-# Here's how that's going to work:
+# About this task:
 1. The client (Insomnia) will send us the **`store`** name where they want us to add their **new item**.
 2. They will also send us the **`name`** and **`price`** of the new item.
 3. We will go through the stores one at a time until we find the correct one (whose name matches what the user gave us).
