@@ -89,7 +89,7 @@ Here, we will add items to the store (Kurro Stores) that we hard-coded in the pr
 
 ## **Step 1:**  Use the following steps to create a dynamic URL route pattern and code the endpoint for creating items within a store:
 
-1. To define an endpoint that handles HTTP **`POST`** requests, use the **`@app.post`** decorator. The URL pattern contains a dynamic parameter '**`<string:name>`**,' where '**`name`**' is a variable that will hold the value (store's name) extracted from the URL. So, the route decorator is @pp.post("/store/<string: name>/item"), which is associated with the 'create_item' function.
+1. To define an endpoint that handles HTTP **`POST`** requests, use the **`@app.post`** decorator. The URL pattern contains a dynamic parameter '**`<string:name>`**,' where '**`name`**' is a variable that will hold the value (store's name) extracted from the URL. So, the route decorator is **`@pp.post("/store/<string:name>/item")`**, which is associated with the '**`create_item`**' function.
 
 ```python
 @app.post("/store/<string:name>/item")
