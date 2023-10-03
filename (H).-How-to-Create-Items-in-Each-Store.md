@@ -87,7 +87,7 @@ Here, we will add items to the store (Kurro Stores) that we hard-coded in the pr
 
 ## Here are the steps for adding items to a store:
 
-## **Step 1:**  Use the following steps to create a dynamic URL route pattern and code the endpoint for creating items within a store:
+## **Step 1:**  Use the following steps to create a dynamic URL route and code the endpoint for creating items within a store:
 
 1. To define an endpoint that handles HTTP **`POST`** requests, use the **`@app.post`** decorator. The URL pattern contains a dynamic parameter '**`<string:name>`**,' where '**`name`**' is a variable that will hold the value (store's name) extracted from the URL. So, the route decorator is **`@pp.post("/store/<string:name>/item")`**, which is associated with the '**`create_item`**' function.
 
@@ -158,12 +158,9 @@ def create_item(name):
 We will use our route plus an HTTP **`POST`** method to create our endpoint. We will then use the URL from the client, the JSON body, and a **`POST`** request to create an item. 
 
 ### Pre-requisite
-
-* Dynamic URL Parameter: **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**
-
+* Resource Name: **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**
 * Request Body: Prepare the data to enter on the request body; the **`name`** and **`price`** of the item. 
-
-* Resource name (route): **`POST/store/<string:name>/item Create item`**
+* Dynamic URL route: **`POST/store/<string:name>/item Create item`**
 
 ### Here are the steps to create items using an HTTP **`POST`** request method:
 1. To make a new HTTP request on the Insomnia client, click the plus sign and select the '**`HTTP Request`**' tab. Alternatively, type '**`Ctrl+N`**' from the keyboard.
@@ -177,7 +174,6 @@ We will use our route plus an HTTP **`POST`** method to create our endpoint. We 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/select%20an%20HTTP%20Method%20POST%20and%20enter%20our%20Dynamic%20URL%20for%20creating%20items-1.png">
 </p>
-
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/select%20an%20HTTP%20Method%20POST%20and%20enter%20our%20Dynamic%20URL%20for%20creating%20items.png-%20How%20it%20looks%20like-1.png">
