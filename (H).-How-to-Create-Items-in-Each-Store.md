@@ -35,32 +35,7 @@ def create_store():
     return new_store, 201
 ```
 
-# How to Obtain Client Data from the REST API
-* A RESTful API offers several methods for receiving client data. The specific approach depends on the requirements and design of the API.
-* Previously, we received client data in a JSON body (**`Request Body`**), which enabled us to create the [store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-Create-Stores-in-a-REST-API) endpoint.
-* How the client sends their data to us determines how we will code a route for that endpoint.
-* For this request, the client will send us data in two ways: in a **`Request Body`** and **`Dynamic URL`** Parameters.
-* The following link provides further information on the typical techniques for retrieving client data from a REST API: [Common ways of receiving client data from a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/The-Ways-of-Receiving-Client-Data-in-a-REST-API/_edit). 
-
-## What does a dynamic URL look like?
-### Here are a couple of examples of dynamic URLs:
-
-1. **`/store/Kurro Stores/item`**
-2. **`/store/another-store/item`**
-3. **`/store/a/item`**
-
-In these three URLs, the store's name is **`Kurro Stores`**, **`another store`**, and **`a`**. 
-
-Flask enables us to define dynamic endpoints and get client information from URLs directly. That allows us to make more intuitive URLs for users. For example, it is better to make an item by going to **` POST /store/Kurro Stores/item`** rather than going to **`POST /add items`** and then passing in the store name in the JSON body. 
-
-# Pre-requisite for this section
-You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
-
-</p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Pre-requisite%20210923.1.png">
-</p>
-
-# About this task:
+## About this task:
 1. The client (Insomnia) will send us a dynamic URL with the **`store name`** to which they want us to add their new item.
 2. They will also include the **`name`** and **`price`** of the new item in the `JSON body`.
 3. Then, we will go through the stores one at a time until we find the correct one (whose name matches what the user gave us).
@@ -82,13 +57,18 @@ stores = [
 4. We will append a **`new item`** dictionary to that store's items list. 
 5. Below are the steps to create items within a store using a dynamic URL:
 
-#  The Steps to Create Items within a Store
-Here, we will add items to the store (Kurro Stores) that we hard-coded in the previous section; we will then create another new store and add more products to this new store. 
+# The Steps to Create Items within a Store
+Here, we will add items to the store (Kurro Stores) that we hard-coded in the previous section; we will then create another new store and add more products to this new store.
+ 
+## Pre-requisite for this task:
+You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Pre-requisite%20210923.1.png">
+</p>
 
 ## Here are the steps for adding items to a store:
-
-## **Step 1:**  Use the following steps to create a dynamic URL route and code the endpoint for creating items within a store:
-
+### **Step 1:**  Use the following steps to create a dynamic URL route and code the endpoint for creating items within a store:
 1. To define an endpoint that handles HTTP **`POST`** requests, use the **`@app.post`** decorator. The URL pattern contains a dynamic parameter '**`<string:name>`**,' where '**`name`**' is a variable that will hold the value (store's name) extracted from the URL. So, the route decorator is **`@pp.post("/store/<string:name>/item")`**, which is associated with the '**`create_item`**' function.
 
 ```python
@@ -154,16 +134,16 @@ def create_item(name):
 
 10. We will now use the Insomnia client to test our endpoint. Remember to restart your app before moving forward with the next step. Below are the steps to test your endpoint.
 
-## **Step 2:** Test the functionality of your endpoint by using the Insomnia client.
-We will use our route plus an HTTP **`POST`** method to create our endpoint. We will then use the URL from the client, the JSON body, and a **`POST`** request to create an item. 
+### **Step 2:** Use the following steps to test the functionality of your endpoint:
+To test the functionality of our API endpoint, we will send an HTTP request to the endpoint we created in Step 1 and review the responses. We will use an HTTP POST method with a dynamic URL to execute this request and include the item **`name`** and **`price`** in the JSON body.
 
 ### Pre-requisite
-* Resource Name: **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**
-* Request Body: Prepare the data to enter on the request body; the **`name`** and **`price`** of the item. 
-* Dynamic URL route: **`POST/store/<string:name>/item Create item`**
+* **API endpoint URL**: **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**
+* **Request Body**: Prepare the data to enter the **`name`** and **`price`** of the item on the request body.
+* **API endpoint title**: **`/store/<string:name>/item Create item in store`**
 
-### Here are the steps to create items using an HTTP **`POST`** request method:
-1. To make a new HTTP request on the Insomnia client, click the plus sign and select the '**`HTTP Request`**' tab. Alternatively, type '**`Ctrl+N`**' from the keyboard.
+### **Step 2.1**: Here are the steps to test the functionality of an endpoint we created in Step 1: 
+1. To make a new HTTP request on the Insomnia client, navigate to the Request Collection, click the plus sign (+), and select the 'HTTP Request' tab. Alternatively, type 'Ctrl + N' from the keyboard.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Select%20an%20HTTP%20request%20to%20make%20a%20new%20request%200707-1.png">
@@ -198,7 +178,7 @@ The server will respond with an appropriate HTTP status code of **`201`**, indic
 </p>
 
 
-### Follow the steps below to create a new store and add items to it:
+### **Step2.2**: Follow the steps below to create a new store and add items to it:
 1. Let us go back to the endpoint we used to create the store.
 2. On the Request Body, select JSON, enter the store's name, and hit the 'Send' tab.
 
@@ -227,9 +207,7 @@ The server responds with an appropriate HTTP status code of **`201`**, indicatin
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%20-%20Status%20code%20and%20Message%200607-1.png">
 </p>
 
-
 4. Finally, we can retrieve all the stores using the **`/store Get all store data`** endpoint. Here, you will notice the list of all the stores we created; our first store has two items added to it, while the new store has one.
-
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store%20Data%200607%20-2.png">
