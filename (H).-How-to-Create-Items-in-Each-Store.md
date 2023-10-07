@@ -143,52 +143,74 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 * **API endpoint title**: **`/store/<string:name>/item Create item in store`**
 
 ### **Step 2.1**: Here are the steps to test the functionality of an endpoint we created in Step 1: 
-1. To make a new HTTP request on the Insomnia client, navigate to the Request Collection, click the plus sign (+), and select the 'HTTP Request' tab. Alternatively, type 'Ctrl + N' from the keyboard.
+1. To send a new HTTP request in Insomnia, go to the homepage, choose your project (REST API Tutorial), and click the Request Collection tab.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Select%20an%20HTTP%20request%20to%20make%20a%20new%20request%200707-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Request%20Collection%20070923.v2.1.png">
 </p>
 
-2. On the Request Line, select an HTTP **`POST`** method, and then enter our dynamic URL and the endpoint for creating items within a store; **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**. Enter the route title for this resource; **`/store/<name>/item Create Item in store`**.
+2. On the Request Collection tab, click the plus sign (**`+)`** next to the filter tab and select the '**`HTTP Request`**' tab. Alternatively, type '**`Ctrl + N`**' from the keyboard.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/select%20an%20HTTP%20Method%20POST%20and%20enter%20our%20Dynamic%20URL%20for%20creating%20items-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request%20070923.v1.png">
+</p>
+
+3. Select an HTTP **`POST`** method on the Request Line, and then enter an API URL in the address field: **`http://127.0.0.1:5000/store/Kurro Stores/item`**.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request%20Select%20Post%20Method%20041023.v1.2.png">
 </p>
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/select%20an%20HTTP%20Method%20POST%20and%20enter%20our%20Dynamic%20URL%20for%20creating%20items.png-%20How%20it%20looks%20like-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Enter%20API%20Endpoint%20in%20the%20address%20field%200700923.v2.1.png">
 </p>
 
-3. On the Request Body, select the JSON tab and enter the **`name`** and **`price`** of the item you want to add to this store. 
+4. To change the route title of this resource, click on the '**`New Request`**' tab and select **`Rename`** from the drop-down.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/ON%20the%20Request%20Body%2C%20select%20the%20JSON%20tab%2C%20and%20enter%20the%20name%20and%20price%20of%20the%20item%20-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request%20API%20Title%20070923.v2.1..png">
 </p>
 
-4. Now, you can select the 'Send' tab to make a POST request to the endpoint URL. The server will receive the request, parse the JSON body, and process the data to create the item.
+5. Change the route title of this resource to '**`/store/<name>/item Create item in store`**.'
 
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/assets/105212105/59af047a-90f2-46c3-b330-ee20f2f56b52">
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request%20API%20Title%20-%20Rename%20-070923.v1.png">
+</p>
+
+6. On the Request Body, select the JSON tab and enter the **`name`** and **`price`** of the item you want to add to this store. 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Enter%20the%20name%20and%20the%20price%20on%20the%20JSON%20Body-070923.v1.png">
+</p>
+
+7. Now, you can select the '**`Send`**' tab to make a **`POST`** request to the endpoint URL. The server will receive the request, parse the JSON body, and process the data to create the item.
+
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Select%20the%20Send%20Button%20070923.v1.png">
 
 
 ### Results: 
-The server will respond with an appropriate HTTP status code of **`201`**, indicating the successful creation of an item. The response will also include additional information, showing the added items within a store. 
+The server returned an HTTP status code of **`201`**. This code indicates the successful creation of an **`item`**. The response also included information about an added **`item`** in a store.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20Items%20in%20store%20-%20Status%20Code%20and%20Message%200607-1.png">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results%20for%20creating%20items%20within%20a%20store%20041023.v1.png">
 </p>
 
 
 ### **Step2.2**: Follow the steps below to create a new store and add items to it:
-1. Let us go back to the endpoint we used to create the store.
-2. On the Request Body, select JSON, enter the store's name, and hit the 'Send' tab.
+1. First, let's return to the endpoint we used to create the store in the previous section.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20not%20store-%20endpoint%20080923.v1.png">
+</p>
+
+2. On the Request Body, select JSON, enter the store's name, and hit the '**`Send`**' tab.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%200607-1.png">
 </p>
 
 ### Results: 
-
-Again, the server will respond with an appropriate HTTP status code of **`201`**, indicating the successful creation of the store. 
+Again, the server responded with an HTTP status code of **`201`**, indicating the successful creation of the store.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%20-%20Status%20Code%20and%20Message%200607-1.png">
