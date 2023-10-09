@@ -55,7 +55,11 @@ stores = [
 ```
 
 4. We will append a **`new item`** dictionary to that store's items list. 
-5. Below are the steps to create items within a store using a dynamic URL:
+
+# How to Obtain Client Data from the REST API
+To start this task, let's first learn how to access the client's data. You can find the different typical ways of obtaining client data at this link: [How to Obtain Client Data from a REST API.](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-Obtain-Client-from-a-REST-API)
+
+Below are the steps to create items within a store using a dynamic URL:
 
 # The Steps to Create Items within a Store
 Here, we will add items to the store (**Kurro Stores**) that we hard-coded in the previous section; we will then create another new store and add more products to this new store.
