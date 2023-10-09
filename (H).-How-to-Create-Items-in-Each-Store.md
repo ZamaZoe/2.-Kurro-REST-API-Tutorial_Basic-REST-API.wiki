@@ -58,7 +58,7 @@ stores = [
 5. Below are the steps to create items within a store using a dynamic URL:
 
 # The Steps to Create Items within a Store
-Here, we will add items to the store (Kurro Stores) that we hard-coded in the previous section; we will then create another new store and add more products to this new store.
+Here, we will add items to the store (**Kurro Stores**) that we hard-coded in the previous section; we will then create another new store and add more products to this new store.
  
 ## Pre-requisite for this task:
 You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
@@ -134,22 +134,26 @@ def create_item(name):
 
 10. We will now use the Insomnia client to test our endpoint. Remember to restart your app before moving forward with the next step. Below are the steps to test your endpoint.
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Relaod%20the%20APP%20-%20Flask%20Run%20-1.png">
+</p>
+
 ### **Step 2:** Use the following steps to test the functionality of your endpoint:
-To test the functionality of our API endpoint, we will send an HTTP request to the endpoint we created in Step 1 and review the responses. We will use an HTTP POST method with a dynamic URL to execute this request and include the item **`name`** and **`price`** in the JSON body.
+To test the functionality of our API endpoint, we will send an HTTP request to the endpoint we created in Step 1 and review the responses. We will use an HTTP **`POST`** method with a dynamic URL to execute this request and include the item **`name`** and **`price`** in the **`JSON body`**.
 
 ### Pre-requisite
 * **API endpoint URL**: **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**
-* **Request Body**: Prepare the data to enter the **`name`** and **`price`** of the item on the request body.
+* **Request Body**: Please add the item's **`name`** and **`price`** in the JSON body field.
 * **API endpoint title**: **`/store/<string:name>/item Create item in store`**
 
 ### **Step 2.1**: Here are the steps to test the functionality of an endpoint we created in Step 1: 
-1. To send a new HTTP request in Insomnia, go to the homepage, choose your project (REST API Tutorial), and click the Request Collection tab.
+1. To send a new HTTP request in Insomnia, go to the homepage, choose your project (**`REST API Tutorial`**), and click the '**`Request Collection`**' tab.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Request%20Collection%20070923.v2.1.png">
 </p>
 
-2. On the Request Collection tab, click the plus sign (**`+)`** next to the filter tab and select the '**`HTTP Request`**' tab. Alternatively, type '**`Ctrl + N`**' from the keyboard.
+2. On the '**`Request Collection`**' tab, click the plus sign (**`+)`** next to the '**`Filter tab`**' and select the '**`HTTP Request`**' tab. Alternatively, type '**`Ctrl + N`**' from the keyboard.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request%20070923.v1.png">
@@ -177,7 +181,7 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/New%20HTTP%20Request%20API%20Title%20-%20Rename%20-070923.v1.png">
 </p>
 
-6. On the Request Body, select the JSON tab and enter the **`name`** and **`price`** of the item you want to add to this store. 
+6. On the Request Body, select the '**`JSON`**' tab and enter the **`name`** and **`price`** of the item you want to add to this store. 
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Enter%20the%20name%20and%20the%20price%20on%20the%20JSON%20Body-070923.v1.png">
@@ -194,15 +198,14 @@ The server returned an HTTP status code of **`201`**. This code indicates the su
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results%20for%20creating%20items%20within%20a%20store%20041023.v1.png">
 </p>
 
-
-### **Step2.2**: Follow the steps below to create a new store and add items to it:
+### **Step 2.2**: Follow the steps below to create a new store and add items to it:
 1. First, let's return to the endpoint we used to create the store in the previous section.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20not%20store-%20endpoint%20080923.v1.png">
 </p>
 
-2. On the Request Body, select JSON, enter the store's name, and hit the '**`Send`**' tab.
+2. On the Request Body, select '**`JSON`**,' enter the store's name, and click the '**`Send`**' tab to execute this request.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%200607-1.png">
@@ -221,7 +224,7 @@ Again, the server responded with an HTTP status code of **`201`**, indicating th
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Endpoint%20for%20Creating%20items%20within%20a%20store%20090923.v1.png">
 </p>
  
-4. Let's update the URL to **`http://127.0.0.1:5000/store/Kurro Stores 2/item`** and keep the method as **`POST`**. Also, include the item's **`name`** and **`price`** in the JSON Request Body, then click the send button to make another HTTP request.
+4. Let's update the URL to **`http://127.0.0.1:5000/store/Kurro Stores 2/item`** and keep the method as **`POST`**. Also, include the item's **`name`** and **`price`** in the **`JSON body`**, then click the '**`Send`**' button to make another HTTP request.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%200607-1.png">
@@ -242,6 +245,7 @@ Once again, the server returned an HTTP status code of **`201`** to confirm the 
 </p>
 
 2. Our app displays successful interactions with our client, Insomnia.
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/VS%20Code%20-%20Status%20Codes%200607-3.png">
 </p>
@@ -292,10 +296,10 @@ def create_item(name):
 ```
 
 # Conclusion
-1. If the client enters a valid store name in the URL, they will not receive a "404, store not found" error message.
-2. The function will terminate when the For loop reaches the "return new_item, 201" line.
+1. If the client enters a valid store name in the URL, they will not receive a "**`404`, `Store not found`**" error message.
+2. The function will terminate when the For loop reaches the "**`return new_item, 201`**" line.
 3. If the store does not exist, the for loop will iterate through all the stores and return an error message.
-4. We don't need if/else statements to check if the store exists before returning the "Store not found" message with a status code 404.
+4. We don't need **`if/else`** statements to check if the store exists before returning the "**`Store not found`**" message with a status code **`404`**.
 5. There are other aspects of design that we still need to address in this API; for example, what happens if the user sends us incorrect data or if two stores have the same name? Numerous errors are likely to occur. However, you will become familiar with those complications as we progress through the tutorial.
 
 ### Congratulations! You have successfully learned how to add items to a specific store. The upcoming section will show you how to retrieve a specific store and its products.
