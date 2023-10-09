@@ -87,7 +87,7 @@ def create_item(name):
 request_data = request.get_json()
 ```
 
-4.Next, let us use a for loop to go through the store's list or data structure and locate a store with a matching name. Here, we verify if the store **`"name"`** attribute matches the **`name`** parameter from the URL.
+4. Next, let us use a for loop to go through the store's list or data structure and locate a store with a matching name. Here, we verify if the store **`"name"`** attribute matches the **`name`** parameter from the URL.
 
 ```python
 for store in stores:
@@ -187,7 +187,6 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Select%20the%20Send%20Button%20070923.v1.png">
 
-
 ### Results: 
 The server returned an HTTP status code of **`201`**. This code indicates the successful creation of an **`item`**. The response also included information about an added **`item`** in a store.
 
@@ -216,27 +215,33 @@ Again, the server responded with an HTTP status code of **`201`**, indicating th
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%20-%20Status%20Code%20and%20Message%200607-1.png">
 </p>
 
-3. Let us add items to the store using our dynamic URL and the Request Body, **`POST http://127.0.0.1:5000/store/Kurro Stores 2/item`** 
+3. Now that we have added another store, let's go back to the endpoint for creating items in a store.
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Endpoint%20for%20Creating%20items%20within%20a%20store%20090923.v1.png">
+</p>
+ 
+4. Let's update the URL to **`http://127.0.0.1:5000/store/Kurro Stores 2/item`** and keep the method as **`POST`**. Also, include the item's **`name`** and **`price`** in the JSON Request Body, then click the send button to make another HTTP request.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%200607-1.png">
 </p>
 
 ### Results:
-The server responds with an appropriate HTTP status code of **`201`**, indicating the successful creation of an item. The response includes additional information, showing the added items within a store.
+Once again, the server returned an HTTP status code of **`201`** to confirm the successful creation of an **`item`**. The response included additional information, showing the added items within a store.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%20-%20Status%20code%20and%20Message%200607-1.png">
 </p>
 
-4. Finally, we can retrieve all the stores using the **`/store Get all store data`** endpoint. Here, you will notice the list of all the stores we created; our first store has two items added to it, while the new store has one.
+### **Step 2.3**: To retrieve all the stores, use the '**`/Get all store data`**' endpoint.
+1. Finally, we can retrieve all the stores using the **`/store Get all store data`** endpoint. Here, we have a list of all the stores we created along with the items we added to these stores; our first store has two items added to it, while the new store has one.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Get%20all%20Store%20Data%200607%20-2.png">
 </p>
 
-5.  Our app shows successful interactions with our client (Insomnia).
-
+2. Our app displays successful interactions with our client, Insomnia.
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/VS%20Code%20-%20Status%20Codes%200607-3.png">
 </p>
@@ -287,10 +292,11 @@ def create_item(name):
 ```
 
 # Conclusion
-1. If the client provides a valid store name in the URL, there will not be a **`"404, store not found"`** error message.
-2. When the For loop reaches '**`return new_item, 201`**,' the function will terminate.
+1. If the client enters a valid store name in the URL, they will not receive a "404, store not found" error message.
+2. The function will terminate when the For loop reaches the "return new_item, 201" line.
 3. If the store does not exist, the for loop will iterate through all the stores and return an error message.
-4. So we don't need the '**`if/else`**' statements to check whether the store exists or doesn't exist before we return this message '**`return {"message": "Store not found"}, 404`**.'
-5. There are other aspects of design that we have not addressed in this API; for example, what happens if the user sends us incorrect data or if two stores have the same name? Numerous errors are likely to occur. But you will learn about those complications as we go through the tutorial.
+4. We don't need if/else statements to check if the store exists before returning the "Store not found" message with a status code 404.
+5. There are other aspects of design that we still need to address in this API; for example, what happens if the user sends us incorrect data or if two stores have the same name? Numerous errors are likely to occur. However, you will become familiar with those complications as we progress through the tutorial.
 
-### You have successfully learned how to add items to a particular store. The upcoming section will show you how to retrieve a specific store and its products.
+### Congratulations! You have successfully learned how to add items to a specific store. The upcoming section will show you how to retrieve a specific store and its products.
+
