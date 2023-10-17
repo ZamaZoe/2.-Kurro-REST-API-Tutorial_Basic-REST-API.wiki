@@ -145,12 +145,12 @@ def create_item(name):
 ### **Step 2:** Use the following steps to test the functionality of your endpoint:
 To test the functionality of our API endpoint, we will send an HTTP request to the endpoint we created in Step 1 and review the responses. We will use an HTTP **`POST`** method with a dynamic URL to execute this request and include the item **`name`** and **`price`** in the **`JSON body`**.
 
-### Pre-requisite
+#### Parameters
 * **API endpoint URL**: **`POST http://127.0.0.1:5000/store/Kurro Stores/item`**
 * **Request Body**: Please add the item's **`name`** and **`price`** in the JSON body field.
 * **API endpoint title**: **`/store/<string:name>/item Create item in store`**
 
-### **Step 2.1**: Here are the steps to test the functionality of an endpoint we created in Step 1: 
+#### **Step 2.1**: Here are the steps to test the functionality of an endpoint we created in Step 1: 
 1. To send a new HTTP request in Insomnia, go to the homepage, choose your project (**`REST API Tutorial`**), and click the '**`Request Collection`**' tab.
 
 </p align="center">
@@ -195,14 +195,14 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Select%20the%20Send%20Button%20070923.v1.png">
 
-### Results: 
+#### Results: 
 The server returned an HTTP status code of **`201`**. This code indicates the successful creation of an **`item`**. The response also included information about an added **`item`** in a store.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Results%20for%20creating%20items%20within%20a%20store%20041023.v1.png">
 </p>
 
-### **Step 2.2**: Follow the steps below to create a new store and add items to it:
+#### **Step 2.2**: Follow the steps below to create a new store and add items to it:
 1. First, let's return to the endpoint we used to create the store in the previous section.
 
 </p align="center">
@@ -215,7 +215,7 @@ The server returned an HTTP status code of **`201`**. This code indicates the su
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20another%20store%200607-1.png">
 </p>
 
-### Results: 
+#### Results: 
 Again, the server responded with an HTTP status code of **`201`**, indicating the successful creation of the store.
 
 </p align="center">
@@ -234,14 +234,14 @@ Again, the server responded with an HTTP status code of **`201`**, indicating th
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%200607-1.png">
 </p>
 
-### Results:
+#### Results:
 Once again, the server returned an HTTP status code of **`201`** to confirm the successful creation of an **`item`**. The response included additional information, showing the added items within a store.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Add%20items%20to%20another%20store%20-%20Status%20code%20and%20Message%200607-1.png">
 </p>
 
-### **Step 2.3**: To retrieve all the stores, use the '**`/Get all store data`**' endpoint.
+#### **Step 2.3**: To retrieve all the stores, use the '**`/Get all store data`**' endpoint.
 1. Finally, we can retrieve all the stores using the **`/store Get all store data`** endpoint. Here, we have a list of all the stores we created along with the items we added to these stores; our first store has two items added to it, while the new store has one.
 
 </p align="center">
@@ -254,7 +254,7 @@ Once again, the server returned an HTTP status code of **`201`** to confirm the 
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/VS%20Code%20-%20Status%20Codes%200607-3.png">
 </p>
 
-## Here is the code for this section: 
+# Here is the code for this section: 
 
 ```python
 from flask import Flask, request
