@@ -243,9 +243,12 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/HTTP%20POST%20RESULTs%20280623.4.2.png">
 </p>
 
-2.The most common status code is **`200`**, which means **`OK`**. Flask typically returns the same status code by default. If you look at the above screenshot, you will notice that the **`get_stores()`** function from the first endpoint we created returns the same **`200`** (**`OK`**) status code.
+2. The most common status code is **`200`**, which means **`OK`**. Flask typically returns the same status code by default. If you look at the above screenshot, you will notice that the **`get_stores()`** function from the first endpoint we created returns the same **`200`** (**`OK`**) status code.
+
 3. Since we wanted the app to display a unique status code, we used Flask to redefine our code, and we made it the second output of an endpoint function.
+
 4. Therefore, our function for this endpoint, '**def create_store()**:', returned a customized response success message with a status code of **201 (OK)**, which signifies 'Created'.
+
 5. If we restart our app and make another **`GET`** HTTP request, the store we created won't appear because Python lists don't persist between app runs. They just get deleted because they live only in memory.
 
 </p align="center">
@@ -253,6 +256,7 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 </p>
 
 6. We will use a database in the upcoming sections, as it offers significant advantages over a Python list.
+
 7. Now that we know how to create **`stores`** in a REST API, let’s move forward and learn how to create **`items`** in each store. 
 
 #### Here's the link to the next section of the tutorial:[How to Create Items within a Store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
