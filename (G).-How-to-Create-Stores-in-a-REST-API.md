@@ -67,7 +67,7 @@ You must have Visual Studio Code and Insomnia client screens placed side by side
 
 ## Here are the steps to create a store endpoint:
 
-### **Step 1**: Use the following steps to create a route and code your store endpoint:
+## **Step 1**: Use the following steps to create a route and code your store endpoint:
 
 1. Import **``request``** from **`flask`**
 
@@ -162,7 +162,7 @@ def create_store():
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Relaod%20the%20APP%20-%20Flask%20Run%20-1.png">
 </p>
 
-### Step 2: Use the following steps to test the functionality of your endpoint:
+## Step 2: Use the following steps to test the functionality of your endpoint:
 To test the functionality of our API endpoint, we will send an HTTP request to the endpoint we created in Step 1 and review the responses. We will use an HTTP **`POST`** method with our route **`("/store")`** to execute this request and include the store **`name`** in the JSON body. 
 
 #### Paremeters:
@@ -170,9 +170,9 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 2. Request Body: Please include the store **`name`** on the JSON body tab.
 3. API Endpoint Title (Resource name): **`/store Create a new store`**.
 
-#### Here are the steps to test the functionality of an endpoint we created in Step 1:
+## Here are the steps to test the functionality of an endpoint we created in Step 1:
 1. To send a new HTTP request in Insomnia, go to the homepage, choose your project (**REST API Tutorial**), and click the '**`Request Collection`**' tab.
-
+ 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Request%20Collection%20070923.v2.1.png">
 </p>
@@ -221,7 +221,7 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Send%20New%20POST%20Request%20%202806-1.png">
 </p>
 
-#### Results: 
+## Results: 
 1. Our API returned a newly created store with an empty list '**`[]`**' and a status code of **`201`**, which means created.
 
 </p align="center">
@@ -244,9 +244,7 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 </p>
 
 2. The most common status code is **`200`**, which means **`OK`**. Flask typically returns the same status code by default. If you look at the above screenshot, you will notice that the **`get_stores()`** function from the first endpoint we created returns the same **`200`** (**`OK`**) status code.
-
 3. Since we wanted the app to display a unique status code, we used Flask to redefine our code, and we made it the second output of an endpoint function.
-
 4. Therefore, our function '**`create_store()`**' returned a customized success message with a status code of **`201`**(**`OK`**), which means '**Created**.'
 5. If we were to restart our app and make another **`GET`** HTTP request, the store we created wouldn't appear because Python lists don't persist between app runs. They just get deleted because they live only in memory.
 
@@ -255,10 +253,9 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 </p>
 
 6. Thus, we will use a database instead of a Python list in the upcoming sections because it provides significant advantages.
-
 7. Since we now know how to create **`stores`** in a REST API, let's move forward in the next section and learn how to add **`items`** to each store.
 
-### Here's the link to the next section of the tutorial:
+## Here's the link to the next section of the tutorial: 
 [How to Create Items within a Store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
 
 
