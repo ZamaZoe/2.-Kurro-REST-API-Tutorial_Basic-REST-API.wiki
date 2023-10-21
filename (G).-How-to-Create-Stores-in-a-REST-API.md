@@ -28,7 +28,7 @@ def get_stores():
 ```
 
 ## About this task:
-1. To create a store, we will first receive data in JSON format from a client. For this tutorial, our client is the insomnia client, but it could be another Python app, a JavaScript app, a mobile app, a web app, etc.
+1. To create a store, we will first receive data in **`JSON`** format from a client. For this tutorial, our client is the insomnia client, but it could be another Python app, a JavaScript app, a mobile app, a web app, etc.
 
 2. The client will provide us with the '**store name**,' and we will add it to the database (a Python list), as shown below. We will use this information from the client to create a resource and call this resource (**``/store``**).
 
@@ -105,7 +105,7 @@ new_store = {"name": request_data["name"], "items": []}
  stores.append(new_store)
 ```
 
-6. After creating the '**`store`**', we will send a JSON response. This response includes the newly created store, along with an empty list'**`[]`**.' To confirm the successful creation of the store, we also include a '**`201`**' status code. That marks the end of our function.
+6. After creating the '**`store`**', we will send a JSON response. This response includes the newly created store along with an empty list'**`[]`**.' To confirm the successful creation of the store, we also include a '**`201`**' status code. That marks the end of our function.
 
 ```python
 return new_store, 201
@@ -122,7 +122,7 @@ def create_store():
     return new_store, 201
 ```
 
-8. Your code should look similar to the one provided here:   
+8. Your code should look similar to the one provided here:
 
 ```python
 from flask import Flask, request
@@ -155,7 +155,7 @@ def create_store():
     return new_store, 201
 ```
 
-9. We will now use the Insomnia client to test and ensure our endpoint functions as expected by creating and sending a new HTTP **`POST`** request. 
+9. We will now use the Insomnia client to test and ensure our endpoint functions as expected by creating and sending a new HTTP **`POST`** request.
 10. Remember to restart your app before moving forward with the next step.
 
 </p align="center">
@@ -163,11 +163,11 @@ def create_store():
 </p>
 
 ## Step 2: Use the following steps to test the functionality of your endpoint:
-To test the functionality of our API endpoint, we will send an HTTP request to the endpoint we created in Step 1 and review the responses. We will use an HTTP **`POST`** method with our route **`("/store")`** to execute this request and include the store **`name`** in the JSON body. 
+To test the functionality of our API endpoint, we will send an HTTP request to the endpoint we created in Step 1 and review the responses. We will use an HTTP **`POST`** method with our route **`("/store")`** to execute this request and include the store **`name`** in the **JSON body**.
 
 #### Paremeters:
 1. API Endpoint URL: **`POST`** http://127.0.0.1:5000/store.
-2. Request Body: Please include the store **`name`** on the JSON body tab.
+2. Request Body: Please include the store **`name`** on the **JSON body** tab.
 3. API Endpoint Title (Resource name): **`/store Create a new store`**.
 
 ## Here are the steps to test the functionality of an endpoint we created in Step 1:
@@ -255,7 +255,7 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 6. Thus, we will use a database instead of a Python list in the upcoming sections because it provides significant advantages.
 7. Since we now know how to create **`stores`** in a REST API, let's move forward in the next section and learn how to add **`items`** to each store.
 
-## Here's the link to the next section of the tutorial: 
+## Here's the link to the next section of the tutorial:
 [How to Create Items within a Store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
 
 
