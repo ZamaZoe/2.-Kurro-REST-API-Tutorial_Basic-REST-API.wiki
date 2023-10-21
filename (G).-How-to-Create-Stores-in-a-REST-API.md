@@ -59,7 +59,7 @@ from flask import Flask, request
 Here, we will add a new store to the API using information received from the client (Insomnia).
 
 ## Prerequisites for this task:
-You must have Visual Studio Code and Insomnia client screens placed side by side, as shown in the following screenshot. Always be in the Insomnia client, running requests, testing your app, and ensuring your writing is correct.
+To ensure accuracy, have Visual Studio Code and Insomnia client screens open side by side. Always be in the Insomnia client, running requests, testing your app, and verifying your writing.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/Pre-requisite%20210923.1.png">
