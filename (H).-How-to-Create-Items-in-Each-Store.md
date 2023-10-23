@@ -147,7 +147,7 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 
 #### Parameters
 * **API Endpoint URL**: **`POST`** http://127.0.0.1:5000/store/Kurro2%Stores/item
-* **Request Body**: Please add the item's **`name`** and **`price`** in the **JSON body** field.
+* **Request Body**: Please enter the item's **`name`** and **`price`** in the **JSON body** field.
 * **API Endpoint Title**: **`/store/<string:name>/item Create item in store`**
 
 #### **Step 2.1**: Here are the steps to test the functionality of an endpoint we created in Step 1:
@@ -307,5 +307,5 @@ def create_item(name):
 
 ### Congratulations! You have successfully learned how to add items to a specific store. The upcoming section will show you how to retrieve a specific store and its products.
 
-Here's a link to the following section: [How to Retrieve a Specific Store and Its Items](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(I).-How-to-Retrieve-a-Specific-Store-and-its-Items)
+To learn how to retrieve a specific store and its items, follow this link: [How to Retrieve a Specific Store and Its Items](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(I).-How-to-Retrieve-a-Specific-Store-and-its-Items)
 
