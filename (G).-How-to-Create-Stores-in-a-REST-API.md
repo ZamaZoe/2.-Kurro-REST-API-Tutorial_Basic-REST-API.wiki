@@ -254,8 +254,7 @@ To test the functionality of our API endpoint, we will send an HTTP request to t
 
 6. Thus, we will use a database instead of a Python list in the upcoming sections because it provides significant advantages.
 7. Since we now know how to create **`stores`** in a REST API, let's move forward in the next section and learn how to add **`items`** to each store.
-
-**Here's the link to the next section of the tutorial**: [How to Create Items within a Store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
+8. Here's the link to the next section of the tutorial: [How to Create Items within a Store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
 
 
 
