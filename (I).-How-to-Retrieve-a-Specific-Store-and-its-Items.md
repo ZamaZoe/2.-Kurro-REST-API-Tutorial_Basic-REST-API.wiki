@@ -189,7 +189,8 @@ The server responded with a '**`200 OK`**' status code. It included store inform
 1. Although the two endpoints are similar, the primary goal of this exercise was to show you the various requests you can make with the API.
 2. It is advisable to return a dictionary instead of a list, even for a single object, as dictionaries offer more flexibility when you need to expand the code later.
 3. To access the complete code for our basic REST API, follow this link: [Complete Code: Basic REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(J)-Complete-Code-%E2%80%90-Basic-REST-API)  
+4. In the upcoming sections, we will explore Docker, the storage platform we will use to migrate our REST API project from a Python list to a database.
+5. To learn about Docker, follow this link: [Introduction to Docker ](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction-to-Docker/wiki/Introduction-to-Docker)
 
-## Congratulations on successfully learning how to build a basic REST API. Let's first delve into Docker, the storage platform we will use, before we migrate our REST API project from a Python list to a database.
+### Congratulations on successfully learning how to build a basic REST API!
 
-To learn about Docker, follow this link: [Introduction to Docker ](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction-to-Docker/wiki/Introduction-to-Docker)
