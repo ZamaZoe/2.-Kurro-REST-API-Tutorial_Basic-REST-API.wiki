@@ -307,7 +307,7 @@ def create_item(name):
 2. If the store does not exist, the for loop will iterate through all the stores and return an error message. Therefore, we don't need **`if/else`** statements to check if the store exists before returning the "**`Store not found`**" message with a **`404`** status code.
 3. Furthermore, we still need to address other aspects of design in this API; for example, what happens if the user sends us incorrect data or if two stores have the same name? Numerous errors are likely to occur. However, you will become familiar with those complications as we progress through the tutorial.
 
-### Congratulations! You have successfully learned how to add items to a specific store. The upcoming section will show you how to retrieve a specific store and its products.
+### You did it! You have successfully learned how to add items to a specific store. The upcoming section will show you how to retrieve a specific store and its products.
 
 To learn how to retrieve a specific store and its items, follow this link: [How to Retrieve a Specific Store and Its Items](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(I).-How-to-Retrieve-a-Specific-Store-and-its-Items)
 
