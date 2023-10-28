@@ -192,4 +192,4 @@ The server responded with a '**`200 OK`**' status code. It included store inform
 
 ## Congratulations on successfully learning how to build a basic REST API. Let's first delve into Docker, the storage platform we will use, before we migrate our REST API project from a Python list to a database.
 
-To learn about Docker, follow this link: [Introduction to Docker ](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction-to-Docker/wiki/Introduction-to-Docker).
+To learn about Docker, follow this link: [Introduction to Docker ](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction-to-Docker/wiki/Introduction-to-Docker)
