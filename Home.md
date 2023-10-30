@@ -1,14 +1,16 @@
-Welcome to the Kurro Stores API-Tutorial-Outline wiki!
+# Welcome to the Kurro Stores API-Tutorial-Outline Wiki!
 
 
-Here is the outline for this tutorial
-
-1. [Basic REST API Overview](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-Basic-REST-API-Overview)
-2. [Getting Setup](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(B).-Getting-Setup)
-3. [Your First REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(C).-Your-First-REST-API-Endpoint)
-4. [What is JSON](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(D).-What-is-JSON)
-5. [How to interact with your first REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-interact-with-your-REST-API)
-6. [How to create stores in a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-Create-Stores-in-a-REST-API)
-7. [How to create items in each store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
-8. [How to retrieve a specific store and its items](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/How-to-Retrieve-a-Specific-Store-and-its-Items)
-9. [Complete Code - Basic REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/Complete-Code-%E2%80%90-Basic-REST-API)
+## Here is the outline for this tutorial
+1. [REST API Tutorial Overview](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-Basic-REST-API-Overview)
+2. [Basic REST API Overview](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-Basic-REST-API-Overview)
+3. [Getting Setup](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(B).-Getting-Setup)
+4. [Your First REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(C).-Your-First-REST-API-Endpoint)
+5. [What is JSON](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(D).-What-is-JSON)
+6. [Getting Started with Insomnia](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(E).-Getting-Started-with-Insomnia)
+7. [How to interact with your first REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(F).-How-to-interact-with-your-REST-API)
+8. [How to create stores in a REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(G).-How-to-Create-Stores-in-a-REST-API)
+9. [How to create items in each store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
+10. [How to retrieve a specific store and its items](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(I).-How-to-Retrieve-a-Specific-Store-and-its-Items)
+11. [Complete Code: Basic REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(J)-Complete-Code-%E2%80%90-Basic-REST-API)
+12. [How to Obtain Client Data](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(K).-How-to-Obtain-Client-from-a-REST-API)
