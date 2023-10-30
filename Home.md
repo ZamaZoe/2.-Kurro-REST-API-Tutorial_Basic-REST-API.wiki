@@ -3,7 +3,7 @@ Welcome to the Kurro Stores API-Tutorial-Outline wiki!
 
 Here is the outline for this tutorial
 
-1. [Basic REST API Overview](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/Basic-REST-API-Overview)
+1. [Basic REST API Overview](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-Basic-REST-API-Overview)
 2. [Getting Setup](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/Getting-Setup)
 3. [Your First REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/Your-First-REST-API-Endpoint)
 4. [What is JSON](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/What-is-JSON)
