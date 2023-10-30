@@ -9,6 +9,13 @@ Before venturing into this tutorial, let us expand on understanding an API, REST
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.2.png" width="950" height="325">
 </p>
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/REST%20API%20Overveiw-1.png">
+</p>
+
+
+
+
 Looking at the diagram above, let's say you have a mobile app that needs to access data from a server. The API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
 
 
