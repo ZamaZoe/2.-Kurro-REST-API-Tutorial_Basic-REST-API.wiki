@@ -4,20 +4,11 @@ Before venturing into this tutorial, let us expand on understanding an API, REST
 # What is an API?
 **API** is an acronym for "**Application Programming Interface**." It is a set of protocols, tools, and standards for building software applications. APIs allow different software applications to communicate with each other and exchange data, as shown in the following infographic. 
 
-
-</p align="center"> 
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.2.png" width="950" height="325">
-</p>
-
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/REST%20API%20Overveiw-1.png">
 </p>
 
-
-
-
 Looking at the diagram above, let's say you have a mobile app that needs to access data from a server. The API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
-
 
 # What is the Purpose of using an API?
 An API allows one application to request information or functionality from another application in a standardized way without understanding the underlying technical details of how the other application works.
@@ -30,7 +21,7 @@ An API allows one application to request information or functionality from anoth
 5. The API consumer/client can then use the data or functionality the API provides in its application.
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Application%20A%20Functionality%20-%20How%20does%20an%20API%20work%20-2.1.png" width="950" height="325">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/REST%20API%20Overveiw-2.1.png">
 </p>
 
 ## The Benefits of using an API 
@@ -49,7 +40,7 @@ def get_from_db(query):
 By exposing these functions through its API, the library makes it easy for other programs to use its functionality without writing their database access code. That helps to reduce code duplication and makes it easier to build more complex applications by leveraging the functionality provided by the library, as highlighted in the following infographic. 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.1.png" width="950" height="325">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/What's%20an%20API-1.png">
 </p>
 
 # What is REST?
