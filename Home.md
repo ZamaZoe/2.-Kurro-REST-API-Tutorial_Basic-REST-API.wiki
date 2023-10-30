@@ -5,7 +5,7 @@
 1. [REST API Tutorial Overview](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-Basic-REST-API-Overview)
 2. [Basic REST API Overview](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-Basic-REST-API-Overview)
 3. [Getting Setup](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(B).-Getting-Setup)
-4. [Your First REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(C).-Your-First-REST-API-Endpoint)
+4. [Your First REST API Endpoint](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(D).-Your-First-REST-API-Endpoint)
 5. [What is JSON](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(D).-What-is-JSON)
 6. [Getting Started with Insomnia](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(E).-Getting-Started-with-Insomnia)
 7. [How to interact with your first REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(F).-How-to-interact-with-your-REST-API)
