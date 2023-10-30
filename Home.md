@@ -13,4 +13,4 @@
 9. [How to create items in each store](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(H).-How-to-Create-Items-in-Each-Store)
 10. [How to retrieve a specific store and its items](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(I).-How-to-Retrieve-a-Specific-Store-and-its-Items)
 11. [Complete Code: Basic REST API](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(J)-Complete-Code-%E2%80%90-Basic-REST-API)
-12. [How to Obtain Client Data](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(K).-How-to-Obtain-Client-from-a-REST-API)
+12. [Supplementary Info: How to Obtain Client Data](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(K).-How-to-Obtain-Client-from-a-REST-API)
