@@ -1,4 +1,4 @@
-# Welcome to the Kurro Stores API-Tutorial-Outline Wiki!
+# Welcome to the Kurro Stores REST API-Tutorial-Outline Wiki!
 
 
 ## Here is the outline for this tutorial
