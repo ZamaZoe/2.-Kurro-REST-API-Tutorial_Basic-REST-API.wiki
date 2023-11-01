@@ -2,23 +2,28 @@
 Before venturing into this tutorial, let us expand on understanding an API, REST, REST API, and REST API with Flask.
 
 # What is an API?
-**API** is an acronym for "**Application Programming Interface**." It is a set of protocols, tools, and standards for building software applications. APIs allow different software applications to communicate with each other and exchange data, as shown in the following infographic. 
+
+**API** stands for '**Application Programming Interface**.' It is a set of rules, routines, and tools for building software programs. APIs enable software applications to communicate and share data and functionality, as shown in the diagram below.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/REST%20API%20Overveiw-1.png">
 </p>
 
-Looking at the diagram above, let's say you have a mobile app that needs to access data from a server. The API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
+APIs define the methods, functions, and data structures for interacting with a specific software component or service. They offer an easier way for developers to use another software system without worrying about the technical intricacies.
+
+## Example: 
+Let’s assume you have a mobile app that needs to access data from a server. In this scenario, the API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
 
 # What is the Purpose of using an API?
-An API allows one application to request information or functionality from another application in a standardized way without understanding the underlying technical details of how the other application works.
+As mentioned, APIs are a bridge for software applications to communicate and share data with other systems or services. They are essential in software development and fundamental to creating efficient and feature-rich applications.
 
-## How does an API work? 
-1. The source API publishes the API, which defines the rules and specifications for accessing the data or functionality it provides.
-2. The API consumer/client (such as a mobile app) sends a call (a request) to the API, asking for a specific data set or functionality.
-3. The API processes the request and retrieves the requested data or performs the requested action.
-4. The API returns a response to the API consumer containing the requested data or confirmation of the task's success status.
-5. The API consumer/client can then use the data or functionality the API provides in its application.
+## How does an API work?
+### Here are the basic steps of how an API works:
+1. The **source API** publishes the [API documentation](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference), which defines the rules and specifications for interacting with an API. The documentation includes information about available endpoints, request methods, data formats, authentication requirements, and usage policies.
+2. An **API consumer** or client (such as a mobile or web app) makes a call (an [HTTP request](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#http-request-methods)) to the API. The request includes an endpoint URL, parameters, headers, and sometimes an API key or authentication token.
+3. An **API server** processes the incoming request. It determines if the request is valid and if the consumer has the required permissions and performs the required actions.
+4. After processing the request, an **API server** generates a response. The response usually includes an [HTTP status code](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#kurro-api-http-status-codes), confirmation of the action's success status, headers, and the requested data. The data can be in various formats, such as JSON, XML, or HTML, depending on the API's design.
+5. An **API consumer** receives the response from the API and can then use the provided data or functionality in its application. For example, if it's a weather API, the consumer's application can display weather information to the user.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/REST%20API%20Overveiw-2.1.png">
