@@ -14,35 +14,36 @@ APIs define the methods, functions, and data structures for interacting with a s
 ## Example: 
 Let’s assume you have a mobile app that needs to access data from a server. In this scenario, the API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
 
-# What is the Purpose of using an API?
-As mentioned, APIs are a bridge for software applications to communicate and share data with other systems or services. They are essential in software development and fundamental to creating efficient and feature-rich applications.
+Once again, APIs are a bridge for software applications to communicate and share data with other systems or services. They are essential in software development and fundamental to creating efficient and feature-rich applications.
 
-## How does an API work?
-### Here are the basic steps of how an API works:
+# How does an API work?
+First, APIs come in various types, each serving specific purposes and use cases. The standard APIs are Web APIs, which use an HTTP protocol to enable communication between applications over the Internet. Web APIs allow applications to access endpoint URLs for sending and receiving requests and responses. Each endpoint corresponds to a particular operation or functionality provided by the API.
+
+This tutorial will primarily focus on Web APIs (Restful APIs). For an in-depth understanding of APIs types, follow this link: [Common Types of APIs](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(M).-Types-of-API's).
+
+## Here are the basic steps of how an API works:
 1. The **source API** publishes the [API documentation](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference), which defines the rules and specifications for interacting with an API. The documentation includes information about available endpoints, request methods, data formats, authentication requirements, and usage policies.
-2. An **API consumer** or client (such as a mobile or web app) makes a call (an [HTTP request](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#http-request-methods)) to the API. The request includes an endpoint URL, parameters, headers, and sometimes an API key or authentication token.
+2. An **API consumer** or client (such as a mobile or web app) sends a call (an [HTTP request](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#http-request-methods)) to the API. The request includes an endpoint URL, parameters, headers, and sometimes an API key or authentication token.
 3. An **API server** processes the incoming request. It determines if the request is valid and if the consumer has the required permissions and performs the required actions.
-4. After processing the request, an **API server** generates a response. The response usually includes an [HTTP status code](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#kurro-api-http-status-codes), confirmation of the action's success status, headers, and the requested data. The data can be in various formats, such as JSON, XML, or HTML, depending on the API's design.
+4. After processing the request, an **API server** generates a response. The response usually includes an [HTTP status code](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#kurro-api-http-status-codes), confirmation of the action's success status, headers, and the requested data. The data can be in various formats, such as [JSON](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(E).-What-is-JSON), [XML](https://en.wikipedia.org/wiki/XML), or [HTML](https://en.wikipedia.org/wiki/HTML), depending on the API's design.
 5. An **API consumer** receives the response from the API and can then use the provided data or functionality in its application. For example, if it's a weather API, the consumer's application can display weather information to the user.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/REST%20API%20Overveiw-2.1.png">
 </p>
 
-## The Benefits of using an API 
-This example shows the benefits of using an API through an implemented simple Python library that can save data to a database. The "library" has an API: the **`save_to_db`** and **`get_from_db`** functions, which it makes available to other software programs (or parts of programs); those programs should use these functions to store and retrieve data from a database.
-
+## Example: 
+The following example illustrates a basic '**Python library**' that saves data to a database. The '**Library**' has an API: the '**`save_to_db`**' and '**`get_from_db`**' functions, which it makes available to other programs (or parts of programs); so, those programs should use these functions to store and retrieve data from a database.
 
 ```python
 def save_to_db(what_to_save):
     pass
 
-
 def get_from_db(query):
     pass
 ````
 
-By exposing these functions through its API, the library makes it easy for other programs to use its functionality without writing their database access code. That helps to reduce code duplication and makes it easier to build more complex applications by leveraging the functionality provided by the library, as highlighted in the following infographic. 
+Therefore, the library exposes its functions through an API, enabling other programs to use its functionality without writing their database access code. That reduces code duplication and simplifies the building of more complex applications by leveraging the library's functionality. The following diagram illustrates this concept.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/blob/main/What's%20an%20API-1.png">
