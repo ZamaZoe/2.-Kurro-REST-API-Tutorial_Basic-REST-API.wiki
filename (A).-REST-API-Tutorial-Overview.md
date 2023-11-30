@@ -17,16 +17,16 @@ Let's assume you have a mobile app that needs to access data from a server. In t
 Once again, APIs are a bridge for software applications to communicate and share data with other systems or services. They are essential in software development and fundamental to creating efficient and feature-rich applications.
 
 
-# How does an API work?
+## How does an API work?
 First, **APIs** come in various types, each serving specific purposes and use cases. The standard APIs are **web APIs,** which use an [HTTP](https://en.wikipedia.org/wiki/HTTP) protocol to enable communication between applications over the Internet. Web APIs allow applications to access endpoint URLs for sending and receiving requests and responses. Each endpoint corresponds to a particular operation or functionality provided by the API.
 
 This tutorial will primarily focus on Web APIs (**Restful APIs**). For an in-depth understanding of APIs types, follow this link: [Common Types of APIs](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(M).-Types-of-API's).
 
 ## Here are the basic steps of how an API works:
 1. The **source API** publishes the [API documentation](https://github.com/ZamaZoe/Kurro-Stores-API-Reference/wiki/Kurro-Stores-API-Reference.v1), which defines the rules and specifications for interacting with an API. The documentation provides information on available endpoints, request methods, data formats, authentication requirements, and usage policies.
-2. An **API consumer** or client (such as a mobile or web app) sends a call (an [HTTP request](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#http-request-methods)) to the API. The request includes an endpoint URL, parameters, headers, and sometimes an API key or authentication token.
+2. An **API consumer** or client (such as a mobile or web app) sends a call (an [HTTP request](https://github.com/ZamaZoe/Kurro-Stores-API-Reference/wiki/Kurro-Stores-API-Reference.v1#http-request-methods)) to the API. The request includes an endpoint URL, parameters, headers, and sometimes an API key or authentication token.
 3. An **API server** processes the incoming request. It determines if the request is valid and if the consumer has the required permissions and performs the required actions.
-4. After processing the request, an **API server** generates a response. The response usually includes an [HTTP status code](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#kurro-api-http-status-codes), confirmation of the action's success status, headers, and the requested data. Depending on the API's design, the data can be in various formats, such as  [JSON](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(E).-What-is-JSON), [XML](https://en.wikipedia.org/wiki/XML), or [HTML](https://en.wikipedia.org/wiki/HTML).
+4. After processing the request, an **API server** generates a response. The response usually includes an [HTTP status code](https://github.com/ZamaZoe/Kurro-Stores-API-Reference/wiki/Kurro-Stores-API-Reference.v1#http-request-methods), confirmation of the action's success status, headers, and the requested data. Depending on the API's design, the data can be in various formats, such as  [JSON](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(E).-What-is-JSON), [XML](https://en.wikipedia.org/wiki/XML), or [HTML](https://en.wikipedia.org/wiki/HTML).
 5. An **API consumer** receives the response from the API and can then use the provided data or functionality in its application. For example, if it's a weather API, the consumer's application can display weather information to the user.
 
 </p align="center">
@@ -54,7 +54,7 @@ Therefore, the library exposes its functions through an API, enabling other prog
 # What is REST?
 **REST** stands for **Representational State Transfer**, a software architectural style for building web applications. It is a set of constraints that define how web services should communicate, built around the concept of [resources](https://github.com/ZamaZoe/2.-Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-REST-API-Tutorial-Overview#what-is-a-resource) and identified by **URIs** (**Uniform Resource Identifiers**). **REST** mainly applies when creating web APIs, enabling communication between different software systems over the Internet.
 
-The main idea behind REST is to utilize an [HTTP](https://en.wikipedia.org/wiki/HTTP) protocol as a communication mechanism between clients and servers. RESTful services provide a uniform interface for accessing and manipulating resources. Standard [HTTP Methods](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Curro-Midrand-API-Reference#http-request-methods), often called **CRUD** (**Create**, **Read**, **Update**, **Delete**) operations, are crucial in defining this interface. Following consistent operations enhances accessibility and promotes scalability, simplicity, and interoperability in distributed systems.
+The main idea behind REST is to utilize an [HTTP](https://en.wikipedia.org/wiki/HTTP) protocol as a communication mechanism between clients and servers. RESTful services provide a uniform interface for accessing and manipulating resources. Standard [HTTP request methods](https://github.com/ZamaZoe/Kurro-Stores-API-Reference/wiki/Kurro-Stores-API-Reference.v1#http-request-methods), often called **CRUD** (**Create**, **Read**, **Update**, **Delete**) operations, are crucial in defining this interface. Following consistent operations enhances accessibility and promotes scalability, simplicity, and interoperability in distributed systems.
 
 # What is a REST API?
 A **REST API** is a web API that uses **HTTP** and follows the principles of the **REST** architecture. The client and server communicate by exchanging representations of resources, typically in formats like **JSON** or **XML**. Hence, a REST API relies on a **client-server architecture**. Here is a simple diagram depicting the REST API.
@@ -97,6 +97,10 @@ With a Flask Stores REST API, the data store might be a **database**, **file sys
 For example, [Kurro Flask Stores REST API](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Kurro-Stores-API-Reference.v1) is a store-related website that allows customers to add **`stores`** and **`items`**. The API provides endpoints for retrieving store and item information, adding items to a shopping cart, and checking out, among other operations. Other applications could also use the API to perform inventory management or order-tracking tasks.
 
 To interact with the **Kurro Flask Stores REST API**, users can send HTTP requests to specific endpoints defined in the API, such as **`/stores`** to retrieve a list of all stores or **`/stores/string: name/items`** to retrieve a list of items associated with a specific store. The API then responds with data formatted in a specified way, such as **JSON**.
+
+# Conclusion
+1. There is no fundamental difference between a REST API designed for standard web services and one designed for cloud services. The principles of REST remain consistent, irrespective of the hosting location. It is crucial to consider specific factors and best practices when developing a REST API for cloud services.
+2. The diagrams in this article are solely for illustration purposes and do not aim to depict the REST API for cloud services.
 
 ### That brings us to the end of this topic. To access an outline for the REST API, we will build  in this tutorial; please follow this link:
 [REST API Tutorial Outline](https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/wiki/Tutorial_Outline)
